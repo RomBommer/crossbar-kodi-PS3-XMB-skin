@@ -156,7 +156,7 @@
 	</include>
 
 	<!-- A vertical column. Left/right move the category bar, then the router
-	     button (9099) sends focus to the column of the new category. -->
+	     button (7099) sends focus to the column of the new category. -->
 	<include name="CrossBarColumn">
 		<param name="id"/>
 		<param name="category"/>
@@ -166,13 +166,13 @@
 				<orientation>vertical</orientation>
 				<focusposition>0</focusposition>
 				<scrolltime tween="cubic" easing="out">220</scrolltime>
-				<onleft condition="!String.IsEqual(Container(9000).ListItem.Property(id),settings)">Control.Move(9000,-1)</onleft>
-				<onleft>SetFocus(9099)</onleft>
-				<onright condition="!String.IsEqual(Container(9000).ListItem.Property(id),power)">Control.Move(9000,1)</onright>
-				<onright>SetFocus(9099)</onright>
+				<onleft condition="!String.IsEqual(Container(7000).ListItem.Property(id),settings)">Control.Move(7000,-1)</onleft>
+				<onleft>SetFocus(7099)</onleft>
+				<onright condition="!String.IsEqual(Container(7000).ListItem.Property(id),power)">Control.Move(7000,1)</onright>
+				<onright>SetFocus(7099)</onright>
 				<onup>noop</onup>
 				<ondown>noop</ondown>
-				<visible allowhiddenfocus="true">String.IsEqual(Container(9000).ListItem.Property(id),$PARAM[category])</visible>
+				<visible allowhiddenfocus="true">String.IsEqual(Container(7000).ListItem.Property(id),$PARAM[category])</visible>
 				<animation effect="fade" start="0" end="100" time="200">Visible</animation>
 				<animation effect="slide" start="0,40" end="0,0" time="220" tween="cubic" easing="out">Visible</animation>
 				<itemlayout height="120" width="1400">

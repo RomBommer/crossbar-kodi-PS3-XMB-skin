@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- CrossBar home: categories across, items down. Focus always sits in a
-     vertical column; the category bar (9000) only tracks the selection. -->
+     vertical column; the category bar (7000) only tracks the selection. -->
 <window>
-	<defaultcontrol always="false">9099</defaultcontrol>
+	<defaultcontrol always="false">7099</defaultcontrol>
 	<backgroundcolor>background</backgroundcolor>
-	<onload condition="String.IsEmpty(Window(home).Property(crossbar_init))">SetFocus(9000,3,absolute)</onload>
-	<onload>SetProperty(crossbar_init,1,home)</onload>
+	<onload condition="String.IsEmpty(Window(home).Property(crossbar_init)) + !System.HasActiveModalDialog">SetFocus(7000,3,absolute)</onload>
+	<onload condition="!System.HasActiveModalDialog">SetProperty(crossbar_init,1,home)</onload>
 	<controls>
 		<include>DefaultBackground</include>
 		<control type="group">
@@ -15,55 +15,55 @@
 		<include>CrossBarClock</include>
 
 		<!-- Router: sends focus to the column of the selected category -->
-		<control type="button" id="9099">
+		<control type="button" id="7099">
 			<include>HiddenObject</include>
-			<onfocus condition="String.IsEqual(Container(9000).ListItem.Property(id),settings) + Integer.IsGreater(Container(9101).NumItems,0)">SetFocus(9101)</onfocus>
-			<onfocus condition="String.IsEqual(Container(9000).ListItem.Property(id),photo) + Integer.IsGreater(Container(9102).NumItems,0)">SetFocus(9102)</onfocus>
-			<onfocus condition="String.IsEqual(Container(9000).ListItem.Property(id),music) + Integer.IsGreater(Container(9103).NumItems,0)">SetFocus(9103)</onfocus>
-			<onfocus condition="String.IsEqual(Container(9000).ListItem.Property(id),video) + Integer.IsGreater(Container(9104).NumItems,0)">SetFocus(9104)</onfocus>
-			<onfocus condition="String.IsEqual(Container(9000).ListItem.Property(id),tv) + Integer.IsGreater(Container(9105).NumItems,0)">SetFocus(9105)</onfocus>
-			<onfocus condition="String.IsEqual(Container(9000).ListItem.Property(id),apps) + Integer.IsGreater(Container(9106).NumItems,0)">SetFocus(9106)</onfocus>
-			<onfocus condition="String.IsEqual(Container(9000).ListItem.Property(id),addons) + Integer.IsGreater(Container(9107).NumItems,0)">SetFocus(9107)</onfocus>
-			<onfocus condition="String.IsEqual(Container(9000).ListItem.Property(id),power) + Integer.IsGreater(Container(9108).NumItems,0)">SetFocus(9108)</onfocus>
-			<onfocus condition="String.IsEqual(Container(9000).ListItem.Property(id),settings) + !Integer.IsGreater(Container(9101).NumItems,0)">SetFocus(9098)</onfocus>
-			<onfocus condition="String.IsEqual(Container(9000).ListItem.Property(id),photo) + !Integer.IsGreater(Container(9102).NumItems,0)">SetFocus(9098)</onfocus>
-			<onfocus condition="String.IsEqual(Container(9000).ListItem.Property(id),music) + !Integer.IsGreater(Container(9103).NumItems,0)">SetFocus(9098)</onfocus>
-			<onfocus condition="String.IsEqual(Container(9000).ListItem.Property(id),video) + !Integer.IsGreater(Container(9104).NumItems,0)">SetFocus(9098)</onfocus>
-			<onfocus condition="String.IsEqual(Container(9000).ListItem.Property(id),tv) + !Integer.IsGreater(Container(9105).NumItems,0)">SetFocus(9098)</onfocus>
-			<onfocus condition="String.IsEqual(Container(9000).ListItem.Property(id),apps) + !Integer.IsGreater(Container(9106).NumItems,0)">SetFocus(9098)</onfocus>
-			<onfocus condition="String.IsEqual(Container(9000).ListItem.Property(id),addons) + !Integer.IsGreater(Container(9107).NumItems,0)">SetFocus(9098)</onfocus>
-			<onfocus condition="String.IsEqual(Container(9000).ListItem.Property(id),power) + !Integer.IsGreater(Container(9108).NumItems,0)">SetFocus(9098)</onfocus>
+			<onfocus condition="String.IsEqual(Container(7000).ListItem.Property(id),settings) + Integer.IsGreater(Container(7101).NumItems,0) + !System.HasActiveModalDialog">SetFocus(7101)</onfocus>
+			<onfocus condition="String.IsEqual(Container(7000).ListItem.Property(id),photo) + Integer.IsGreater(Container(7102).NumItems,0) + !System.HasActiveModalDialog">SetFocus(7102)</onfocus>
+			<onfocus condition="String.IsEqual(Container(7000).ListItem.Property(id),music) + Integer.IsGreater(Container(7103).NumItems,0) + !System.HasActiveModalDialog">SetFocus(7103)</onfocus>
+			<onfocus condition="String.IsEqual(Container(7000).ListItem.Property(id),video) + Integer.IsGreater(Container(7104).NumItems,0) + !System.HasActiveModalDialog">SetFocus(7104)</onfocus>
+			<onfocus condition="String.IsEqual(Container(7000).ListItem.Property(id),tv) + Integer.IsGreater(Container(7105).NumItems,0) + !System.HasActiveModalDialog">SetFocus(7105)</onfocus>
+			<onfocus condition="String.IsEqual(Container(7000).ListItem.Property(id),apps) + Integer.IsGreater(Container(7106).NumItems,0) + !System.HasActiveModalDialog">SetFocus(7106)</onfocus>
+			<onfocus condition="String.IsEqual(Container(7000).ListItem.Property(id),addons) + Integer.IsGreater(Container(7107).NumItems,0) + !System.HasActiveModalDialog">SetFocus(7107)</onfocus>
+			<onfocus condition="String.IsEqual(Container(7000).ListItem.Property(id),power) + Integer.IsGreater(Container(7108).NumItems,0) + !System.HasActiveModalDialog">SetFocus(7108)</onfocus>
+			<onfocus condition="String.IsEqual(Container(7000).ListItem.Property(id),settings) + !Integer.IsGreater(Container(7101).NumItems,0) + !System.HasActiveModalDialog">SetFocus(7098)</onfocus>
+			<onfocus condition="String.IsEqual(Container(7000).ListItem.Property(id),photo) + !Integer.IsGreater(Container(7102).NumItems,0) + !System.HasActiveModalDialog">SetFocus(7098)</onfocus>
+			<onfocus condition="String.IsEqual(Container(7000).ListItem.Property(id),music) + !Integer.IsGreater(Container(7103).NumItems,0) + !System.HasActiveModalDialog">SetFocus(7098)</onfocus>
+			<onfocus condition="String.IsEqual(Container(7000).ListItem.Property(id),video) + !Integer.IsGreater(Container(7104).NumItems,0) + !System.HasActiveModalDialog">SetFocus(7098)</onfocus>
+			<onfocus condition="String.IsEqual(Container(7000).ListItem.Property(id),tv) + !Integer.IsGreater(Container(7105).NumItems,0) + !System.HasActiveModalDialog">SetFocus(7098)</onfocus>
+			<onfocus condition="String.IsEqual(Container(7000).ListItem.Property(id),apps) + !Integer.IsGreater(Container(7106).NumItems,0) + !System.HasActiveModalDialog">SetFocus(7098)</onfocus>
+			<onfocus condition="String.IsEqual(Container(7000).ListItem.Property(id),addons) + !Integer.IsGreater(Container(7107).NumItems,0) + !System.HasActiveModalDialog">SetFocus(7098)</onfocus>
+			<onfocus condition="String.IsEqual(Container(7000).ListItem.Property(id),power) + !Integer.IsGreater(Container(7108).NumItems,0) + !System.HasActiveModalDialog">SetFocus(7098)</onfocus>
 			<!-- Safety net: if focus is ever left here, any key re-routes -->
-			<onleft>SetFocus(9098)</onleft>
-			<onright>SetFocus(9098)</onright>
-			<onup>SetFocus(9098)</onup>
-			<ondown>SetFocus(9098)</ondown>
-			<onclick>SetFocus(9098)</onclick>
+			<onleft>SetFocus(7098)</onleft>
+			<onright>SetFocus(7098)</onright>
+			<onup>SetFocus(7098)</onup>
+			<ondown>SetFocus(7098)</ondown>
+			<onclick>SetFocus(7098)</onclick>
 		</control>
 
 		<!-- Empty column (or apps still loading): hold focus here so left/right
 		     keep working; up/down retries the column. -->
-		<control type="button" id="9098">
+		<control type="button" id="7098">
 			<include>HiddenObject</include>
-			<onleft condition="!String.IsEqual(Container(9000).ListItem.Property(id),settings)">Control.Move(9000,-1)</onleft>
-			<onleft>SetFocus(9099)</onleft>
-			<onright condition="!String.IsEqual(Container(9000).ListItem.Property(id),power)">Control.Move(9000,1)</onright>
-			<onright>SetFocus(9099)</onright>
-			<onup>SetFocus(9099)</onup>
-			<ondown>SetFocus(9099)</ondown>
-			<onclick>SetFocus(9099)</onclick>
+			<onleft condition="!String.IsEqual(Container(7000).ListItem.Property(id),settings)">Control.Move(7000,-1)</onleft>
+			<onleft>SetFocus(7099)</onleft>
+			<onright condition="!String.IsEqual(Container(7000).ListItem.Property(id),power)">Control.Move(7000,1)</onright>
+			<onright>SetFocus(7099)</onright>
+			<onup>SetFocus(7099)</onup>
+			<ondown>SetFocus(7099)</ondown>
+			<onclick>SetFocus(7099)</onclick>
 		</control>
 
 		<!-- Category bar -->
-		<control type="fixedlist" id="9000">
+		<control type="fixedlist" id="7000">
 			<left>180</left><top>250</top><width>1740</width><height>220</height>
 			<orientation>horizontal</orientation>
 			<focusposition>1</focusposition>
 			<scrolltime tween="cubic" easing="out">240</scrolltime>
-			<onfocus>SetFocus(9099)</onfocus>
+			<onfocus>SetFocus(7099)</onfocus>
 			<itemlayout width="220" height="220">
 				<include content="CrossBarCategoryLayout">
-					<param name="selected" value="String.IsEqual(ListItem.Property(id),Container(9000).ListItem.Property(id))"/>
+					<param name="selected" value="String.IsEqual(ListItem.Property(id),Container(7000).ListItem.Property(id))"/>
 				</include>
 			</itemlayout>
 			<focusedlayout width="220" height="220">
@@ -127,7 +127,7 @@
 
 		<!-- Settings -->
 		<include content="CrossBarColumn">
-			<param name="id" value="9101"/>
+			<param name="id" value="7101"/>
 			<param name="category" value="settings"/>
 			<content>
 				<item>
@@ -166,7 +166,7 @@
 
 		<!-- Photo -->
 		<include content="CrossBarColumn">
-			<param name="id" value="9102"/>
+			<param name="id" value="7102"/>
 			<param name="category" value="photo"/>
 			<content>
 				<item>
@@ -180,7 +180,7 @@
 
 		<!-- Music -->
 		<include content="CrossBarColumn">
-			<param name="id" value="9103"/>
+			<param name="id" value="7103"/>
 			<param name="category" value="music"/>
 			<content>
 				<item>
@@ -212,7 +212,7 @@
 
 		<!-- Video -->
 		<include content="CrossBarColumn">
-			<param name="id" value="9104"/>
+			<param name="id" value="7104"/>
 			<param name="category" value="video"/>
 			<content>
 				<item>
@@ -246,7 +246,7 @@
 		<!-- TV: inputs through the Android TV input framework. The input ids
 		     below are the Sony layout (com.sony.dtv.tvinput.external/HWn). -->
 		<include content="CrossBarColumn">
-			<param name="id" value="9105"/>
+			<param name="id" value="7105"/>
 			<param name="category" value="tv"/>
 			<content>
 				<item>
@@ -292,16 +292,16 @@
 
 		<!-- Apps: every installed Android app, live. New installs from the
 		     Play Store appear here on their own; the Store itself is listed. -->
-		<control type="fixedlist" id="9106">
+		<control type="fixedlist" id="7106">
 			<left>400</left><top>470</top><width>1400</width><height>610</height>
 			<orientation>vertical</orientation>
 			<focusposition>0</focusposition>
 			<scrolltime tween="cubic" easing="out">220</scrolltime>
-			<onleft condition="!String.IsEqual(Container(9000).ListItem.Property(id),settings)">Control.Move(9000,-1)</onleft>
-			<onleft>SetFocus(9099)</onleft>
-			<onright condition="!String.IsEqual(Container(9000).ListItem.Property(id),power)">Control.Move(9000,1)</onright>
-			<onright>SetFocus(9099)</onright>
-			<visible allowhiddenfocus="true">String.IsEqual(Container(9000).ListItem.Property(id),apps)</visible>
+			<onleft condition="!String.IsEqual(Container(7000).ListItem.Property(id),settings)">Control.Move(7000,-1)</onleft>
+			<onleft>SetFocus(7099)</onleft>
+			<onright condition="!String.IsEqual(Container(7000).ListItem.Property(id),power)">Control.Move(7000,1)</onright>
+			<onright>SetFocus(7099)</onright>
+			<visible allowhiddenfocus="true">String.IsEqual(Container(7000).ListItem.Property(id),apps)</visible>
 			<animation effect="fade" start="0" end="100" time="200">Visible</animation>
 			<animation effect="slide" start="0,40" end="0,0" time="220" tween="cubic" easing="out">Visible</animation>
 			<itemlayout height="120" width="1400">
@@ -315,7 +315,7 @@
 
 		<!-- Add-ons -->
 		<include content="CrossBarColumn">
-			<param name="id" value="9107"/>
+			<param name="id" value="7107"/>
 			<param name="category" value="addons"/>
 			<content>
 				<item>
@@ -349,7 +349,7 @@
 
 		<!-- Power -->
 		<include content="CrossBarColumn">
-			<param name="id" value="9108"/>
+			<param name="id" value="7108"/>
 			<param name="category" value="power"/>
 			<content>
 				<item>
