@@ -30,6 +30,18 @@
 				<onup>700</onup>
 				<ondown>700</ondown>
 				<visible>Container(9000).HasFocus(1)</visible>
+				<control type="radiobutton" id="790">
+					<label>CrossBar: animated wave background</label>
+					<include>DefaultSettingButton</include>
+					<selected>!Skin.HasSetting(crossbar_no_wave)</selected>
+					<onclick>Skin.ToggleSetting(crossbar_no_wave)</onclick>
+				</control>
+				<control type="radiobutton" id="791">
+					<label>CrossBar: dim the background from 7 PM to 6 AM</label>
+					<include>DefaultSettingButton</include>
+					<selected>!Skin.HasSetting(crossbar_no_night_dim)</selected>
+					<onclick>Skin.ToggleSetting(crossbar_no_night_dim)</onclick>
+				</control>
 				<control type="radiobutton" id="701">
 					<label>$LOCALIZE[31095]</label>
 					<include>DefaultSettingButton</include>

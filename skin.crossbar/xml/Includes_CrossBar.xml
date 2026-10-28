@@ -16,7 +16,7 @@
 			<animation effect="fade" time="2000">VisibleChange</animation>
 			<visible>System.Time(19:00,06:00) + !Skin.HasSetting(crossbar_no_night_dim)</visible>
 		</control>
-		<control type="group">
+		<control type="group" id="7050">
 			<depth>DepthBackground</depth>
 			<visible>!Skin.HasSetting(crossbar_no_wave)</visible>
 			<include content="CrossBarWaveLayer">
@@ -155,34 +155,10 @@
 		</control>
 	</include>
 
-	<!-- A vertical column. Left/right move the category bar, then the router
-	     button (7099) sends focus to the column of the new category. -->
-	<include name="CrossBarColumn">
-		<param name="id"/>
-		<param name="category"/>
-		<definition>
-			<control type="fixedlist" id="$PARAM[id]">
-				<left>400</left><top>470</top><width>1400</width><height>610</height>
-				<orientation>vertical</orientation>
-				<focusposition>0</focusposition>
-				<scrolltime tween="cubic" easing="out">220</scrolltime>
-				<onleft condition="!String.IsEqual(Container(7000).ListItem.Property(id),settings)">Control.Move(7000,-1)</onleft>
-				<onleft>SetFocus(7099)</onleft>
-				<onright condition="!String.IsEqual(Container(7000).ListItem.Property(id),power)">Control.Move(7000,1)</onright>
-				<onright>SetFocus(7099)</onright>
-				<onup>noop</onup>
-				<ondown>noop</ondown>
-				<visible allowhiddenfocus="true">String.IsEqual(Container(7000).ListItem.Property(id),$PARAM[category])</visible>
-				<animation effect="fade" start="0" end="100" time="200">Visible</animation>
-				<animation effect="slide" start="0,40" end="0,0" time="220" tween="cubic" easing="out">Visible</animation>
-				<itemlayout height="120" width="1400">
-					<include>CrossBarItemLayout</include>
-				</itemlayout>
-				<focusedlayout height="150" width="1400">
-					<include>CrossBarItemFocusedLayout</include>
-				</focusedlayout>
-				<nested/>
-			</control>
-		</definition>
-	</include>
+	<!-- Apps directory path: only while the Apps category is selected -->
+	<variable name="CrossBarAppsPath">
+		<value condition="String.IsEqual(Container(7000).ListItem.Property(id),apps)">androidapp://sources/apps/</value>
+		<!-- A blank path keeps the old items; a missing folder lists nothing and clears them -->
+		<value>special://skin/extras/crossbar-no-such-folder/</value>
+	</variable>
 </includes>

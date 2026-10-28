@@ -15,12 +15,4 @@
         <reset>Player.Seeking | Player.Forwarding | Player.Rewinding | Player.HasPerformedSeek(1)</reset>
         <stop>Integer.IsGreaterOrEqual(Skin.TimerElapsedSecs(1109_topbaroverlay),5) | Player.Playing</stop>
     </timer>
-    <timer>
-        <name>crossbar_reroute</name>
-        <description>CrossBar home: if focus is left on the router (for example after a dialog closes), route it to the selected column</description>
-        <start reset="true">Window.IsActive(home) + !System.HasActiveModalDialog + Control.HasFocus(7099)</start>
-        <stop>!Control.HasFocus(7099) | Integer.IsGreaterOrEqual(Skin.TimerElapsedSecs(crossbar_reroute),1)</stop>
-        <onstart>SetFocus(7098)</onstart>
-        <onstart>SetFocus(7099)</onstart>
-    </timer>
 </timers>

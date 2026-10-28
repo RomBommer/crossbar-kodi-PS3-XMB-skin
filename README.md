@@ -6,9 +6,10 @@ evening.
 
 On Android TV it also fixes the two things stock Kodi skins do not do:
 
-- **Apps on the home menu.** The Apps column lists every installed Android app with its
-  icon, live from Kodi's `androidapp://sources/apps/` source. Apps installed from the
-  Play Store appear on their own; the Play Store itself is in the list.
+- **Apps on the home menu.** The Apps column starts with "Get more apps" (Play Store) and
+  then lists every installed Android app with its icon, live from Kodi's
+  `androidapp://sources/apps/` source. Apps installed from the Play Store appear on their
+  own. Selecting one runs `StartAndroidActivity(<package>)`.
 - **TV inputs on the home menu.** HDMI 1-4 and Live TV open through the standard Android
   TV input framework (`content://android.media.tv/passthrough/<input id>` viewed by the
   TV app), using Kodi's `StartAndroidActivity` builtin.
@@ -28,7 +29,21 @@ On Android TV it also fixes the two things stock Kodi skins do not do:
 The shipped input ids are the Sony Bravia layout
 (`com.sony.dtv.tvinput.external/.ExternalTvInputService/HW1..HW4`, opened by
 `com.sony.dtv.tvx`). Other brands use other ids; list yours with
-`adb shell dumpsys tv_input` and edit the TV column in `xml/Home.xml`.
+`adb shell dumpsys tv_input` and edit `SONY_INPUT` in `tools/make_home.py`.
+
+## Editing the menu
+
+`xml/Home.xml` is generated. Edit the `CATEGORIES` and `ITEMS` tables in
+`tools/make_home.py`, then run `python3 tools/make_home.py`.
+
+How it works: one vertical list (id 7100) holds every item, each visible only while its
+category is selected on the bar (id 7000), so focus never leaves the column. The apps
+directory is a second `<content>` in the same list whose path (`$VAR[CrossBarAppsPath]`)
+is only set while Apps is selected.
+
+## Settings
+
+Skin settings > General: animated wave background on/off, evening dim on/off.
 
 ## Controls
 
