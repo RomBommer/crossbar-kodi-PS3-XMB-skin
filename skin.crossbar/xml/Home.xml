@@ -6,12 +6,9 @@
 	<backgroundcolor>background</backgroundcolor>
 	<onload condition="String.IsEmpty(Window(home).Property(crossbar_init)) + !System.HasActiveModalDialog">SetFocus(7000,3,absolute)</onload>
 	<onload condition="!System.HasActiveModalDialog">SetProperty(crossbar_init,1,home)</onload>
+	<onload condition="!Skin.HasSetting(crossbar_sounds_offered) + System.HasAddon(resource.uisounds.crossbar) + !System.HasActiveModalDialog">AlarmClock(crossbar_sounds,ActivateWindow(1120),00:02,silent)</onload>
 	<controls>
 		<include>DefaultBackground</include>
-		<control type="group">
-			<visible>!Player.HasVideo</visible>
-			<include>CrossBarBackground</include>
-		</control>
 		<include>CrossBarClock</include>
 
 		<!-- Category bar: never focused; the column drives it with Control.Move -->

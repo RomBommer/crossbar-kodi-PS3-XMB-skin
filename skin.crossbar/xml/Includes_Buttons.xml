@@ -97,7 +97,7 @@
 		<font>font12</font>
 		<textoffsetx>30</textoffsetx>
 		<textoffsety>10</textoffsety>
-		<textcolor>button_focus</textcolor>
+		<textcolor>accent</textcolor>
 	</include>
 	<include name="DefaultDialogButton">
 		<param name="width">300</param>

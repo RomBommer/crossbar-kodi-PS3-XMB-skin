@@ -1,3 +1,13 @@
+[B]CrossBar 0.3.0[/B]
+- Every window, dialog and settings page uses the CrossBar background and wave
+- Glass-white focus colours that sit on any background
+- Background colour setting: changes each month, or a fixed colour
+- Menu sounds: one-time offer to switch on the CrossBar sound pack, and a Skin Settings button
+- Removed the Estuary colour schemes and background patterns
+
+[B]CrossBar 0.2.0[/B]
+- One-column home menu, Android apps in the Apps category, TV inputs
+
 [B]0.8.5[/B]
 • Updated language files from Transifex
 

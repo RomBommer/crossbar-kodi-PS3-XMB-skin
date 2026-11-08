@@ -105,12 +105,9 @@ def main():
     # SetFocus acts on the topmost window, so skip it while a dialog is up
     a('\t<onload condition="String.IsEmpty(Window(home).Property(crossbar_init)) + !System.HasActiveModalDialog">SetFocus(7000,3,absolute)</onload>')
     a('\t<onload condition="!System.HasActiveModalDialog">SetProperty(crossbar_init,1,home)</onload>')
+    a('\t<onload condition="!Skin.HasSetting(crossbar_sounds_offered) + System.HasAddon(resource.uisounds.crossbar) + !System.HasActiveModalDialog">AlarmClock(crossbar_sounds,ActivateWindow(1120),00:02,silent)</onload>')
     a("\t<controls>")
     a("\t\t<include>DefaultBackground</include>")
-    a("\t\t<control type=\"group\">")
-    a("\t\t\t<visible>!Player.HasVideo</visible>")
-    a("\t\t\t<include>CrossBarBackground</include>")
-    a("\t\t</control>")
     a("\t\t<include>CrossBarClock</include>")
     # bar
     a("")

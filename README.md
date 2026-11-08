@@ -2,7 +2,9 @@
 
 A cross-layout home screen skin for Kodi 21 (Omega): categories across the screen,
 items down, over a slow animated wave whose color follows the month and dims in the
-evening.
+evening. Every other window and dialog (media lists, settings, power menu) uses the
+same background with glass-white highlights. Skin Settings can fix the background to
+one of twelve colors instead of following the month.
 
 On Android TV it also fixes the two things stock Kodi skins do not do:
 
@@ -21,8 +23,10 @@ On Android TV it also fixes the two things stock Kodi skins do not do:
 1. Download `skin.crossbar-<version>.zip` and `resource.uisounds.crossbar-<version>.zip`
    from Releases (or run `./build.sh`).
 2. Kodi: Settings > System > Add-ons > enable Unknown sources.
-3. Settings > Add-ons > Install from zip file > pick each zip.
-4. Settings > Interface > Skin > CrossBar. Optional: Interface > Sounds > CrossBar UI Sounds.
+3. Settings > Add-ons > Install from zip file > pick the sounds zip first, then the skin zip.
+4. Settings > Interface > Skin > CrossBar. On the first visit to the home screen CrossBar
+   offers to switch on its menu sounds (pick "CrossBar UI Sounds"); Skin Settings has the
+   same button later.
 
 ## TV input ids
 

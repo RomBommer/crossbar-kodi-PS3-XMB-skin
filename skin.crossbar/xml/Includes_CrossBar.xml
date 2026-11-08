@@ -7,7 +7,7 @@
 			<depth>DepthBackground</depth>
 			<left>0</left><top>0</top><width>1920</width><height>1080</height>
 			<aspectratio>stretch</aspectratio>
-			<texture background="true">crossbar/bg/month$INFO[System.Date(mm)].jpg</texture>
+			<texture background="true">$VAR[CrossBarBgTexture]</texture>
 		</control>
 		<control type="image">
 			<depth>DepthBackground</depth>
@@ -154,6 +154,28 @@
 			<label>$INFO[ListItem.Label2]</label>
 		</control>
 	</include>
+
+	<!-- Background colour: a fixed colour from Skin Settings, else this month's -->
+	<variable name="CrossBarBgTexture">
+		<value condition="!String.IsEmpty(Skin.String(crossbar_bg))">crossbar/bg/month$INFO[Skin.String(crossbar_bg)].jpg</value>
+		<value>crossbar/bg/month$INFO[System.Date(mm)].jpg</value>
+	</variable>
+
+	<variable name="CrossBarBgLabel">
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),01)">Silver</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),02)">Gold</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),03)">Light green</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),04)">Pink</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),05)">Green</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),06)">Purple</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),07)">Teal</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),08)">Blue</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),09)">Violet</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),10)">Amber</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),11)">Brown</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),12)">Red</value>
+		<value>Changes each month</value>
+	</variable>
 
 	<!-- Apps directory path: only while the Apps category is selected -->
 	<variable name="CrossBarAppsPath">

@@ -502,6 +502,28 @@ SOUNDS_XML = """<?xml version="1.0" encoding="UTF-8"?>
       <name>notification</name>
       <activate>notify.wav</activate>
     </window>
+    <window>
+      <name>contextmenu</name>
+      <activate>menu_open.wav</activate>
+      <deactivate>menu_close.wav</deactivate>
+    </window>
+    <window>
+      <name>shutdownmenu</name>
+      <activate>menu_open.wav</activate>
+      <deactivate>menu_close.wav</deactivate>
+    </window>
+    <window>
+      <name>selectdialog</name>
+      <activate>menu_open.wav</activate>
+    </window>
+    <window>
+      <name>yesnodialog</name>
+      <activate>dialog.wav</activate>
+    </window>
+    <window>
+      <name>okdialog</name>
+      <activate>dialog.wav</activate>
+    </window>
   </windows>
 </sounds>
 """
@@ -526,6 +548,18 @@ def make_sounds():
     bell = (tone(880, 0.3, 0.09) + 0.45 * tone(2217, 0.3, 0.05)
             + 0.25 * tone(3520, 0.3, 0.03) + 0.2 * tone(1320, 0.3, 0.08))
     write_wav(os.path.join(d, "notify.wav"), finalize(bell, 12))
+    # menu_open: soft rising sweep ~110 ms; menu_close: the same falling
+    n = int(SR * 0.11)
+    t = np.arange(n) / SR
+    env = (1 - np.exp(-t / 0.004)) * np.exp(-t / 0.04)
+    for name, f0, f1 in (("menu_open.wav", 700, 1250), ("menu_close.wav", 1150, 650)):
+        f = f0 + (f1 - f0) * (t / 0.11)
+        ph = 2 * np.pi * np.cumsum(f) / SR
+        sig = (np.sin(ph) + 0.25 * np.sin(2 * ph)) * env
+        write_wav(os.path.join(d, name), finalize(sig, 6))
+    # dialog: low two-note prompt ~200 ms
+    dlg = place([(0.0, tone(659.3, 0.14, 0.05)), (0.07, tone(987.8, 0.13, 0.05))], 0.2)
+    write_wav(os.path.join(d, "dialog.wav"), finalize(dlg, 8))
     with open(os.path.join(d, "sounds.xml"), "w", newline="\n") as fh:
         fh.write(SOUNDS_XML)
 

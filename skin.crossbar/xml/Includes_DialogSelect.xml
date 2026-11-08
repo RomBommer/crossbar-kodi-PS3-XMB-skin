@@ -352,7 +352,7 @@
 							<top>60</top>
 							<height>20</height>
 							<font>font23_narrow</font>
-							<textcolor>button_focus</textcolor>
+							<textcolor>accent</textcolor>
 							<shadowcolor>text_shadow</shadowcolor>
 							<align>center</align>
 						</control>
