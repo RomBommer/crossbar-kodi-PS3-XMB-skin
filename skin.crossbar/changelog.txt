@@ -1,3 +1,8 @@
+[B]CrossBar 0.3.1[/B]
+- Sound-pack offer waits 15 seconds and never opens over another dialog or a video
+- The offer is only marked done when Yes or No is pressed
+- Changelog trimmed to CrossBar releases
+
 [B]CrossBar 0.3.0[/B]
 - Every window, dialog and settings page uses the CrossBar background and wave
 - Glass-white focus colours that sit on any background
@@ -7,48 +12,3 @@
 
 [B]CrossBar 0.2.0[/B]
 - One-column home menu, Android apps in the Apps category, TV inputs
-
-[B]0.8.5[/B]
-• Updated language files from Transifex
-
-[B]0.8.3[/B]
-• Updated language files from Transifex
-
-[B]0.8.2[/B]
-• Updated language files from Transifex
-
-[B]0.8.1[/B]
-• Updated language files from Transifex
-
-[B]0.7.13[/B]
-• Updated language files from Transifex
-
-[B]0.7.12[/B]
-• Updated language files from Transifex
-
-[B]0.7.11[/B]
-• Updated language files from Transifex
-
-[B]0.7.10[/B]
-• Updated language files from Transifex
-
-[B]0.7.8[/B]
-• Updated language files from Transifex
-
-[B]0.7.7[/B]
-• Updated language files from Transifex
-
-[B]0.7.3[/B]
-• Updated language files from Transifex
-
-[B]0.7.1[/B]
-• Updated language files from Transifex
-
-[B]0.6.2[/B]
-• Updated language files from Transifex
-
-[B]0.6.1[/B]
-• Updated language files from Transifex
-
-﻿[B]0.0.1[/B]
-• Initial commit
