@@ -1,3 +1,6 @@
+[B]CrossBar 0.3.3[/B]
+- Last hardcoded word in Skin Settings ("Choose") is now translatable
+
 [B]CrossBar 0.3.2[/B]
 - All new menu text is translatable (strings.po ids 31700-31761)
 - Sound-pack offer only opens while Home is still on screen, and never over a menu or dialog

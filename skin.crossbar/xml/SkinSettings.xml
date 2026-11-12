@@ -61,7 +61,7 @@
 				</control>
 				<control type="button" id="793">
 					<label>$LOCALIZE[31753]</label>
-					<label2>Choose</label2>
+					<label2>$LOCALIZE[31754]</label2>
 					<include>DefaultSettingButton</include>
 					<onclick>Addon.Default.Set(kodi.resource.uisounds)</onclick>
 				</control>

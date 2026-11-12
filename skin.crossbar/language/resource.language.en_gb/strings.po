@@ -1126,3 +1126,8 @@ msgstr ""
 msgctxt "#31761"
 msgid "The CrossBar sound pack is installed. Use it for the menu sounds? On the next screen pick \"CrossBar UI Sounds\". You can change this later in Skin Settings."
 msgstr ""
+
+#: /xml/SkinSettings.xml
+msgctxt "#31754"
+msgid "Choose"
+msgstr ""
