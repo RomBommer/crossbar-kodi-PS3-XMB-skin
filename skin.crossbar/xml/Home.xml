@@ -7,6 +7,7 @@
 	<onload condition="String.IsEmpty(Window(home).Property(crossbar_init)) + !System.HasActiveModalDialog">SetFocus(7000,3,absolute)</onload>
 	<onload condition="!System.HasActiveModalDialog">SetProperty(crossbar_init,1,home)</onload>
 	<onload condition="!Skin.HasSetting(crossbar_sounds_offered) + System.HasAddon(resource.uisounds.crossbar) + !System.HasActiveModalDialog">AlarmClock(crossbar_sounds,ActivateWindow(1120),00:00:15,silent)</onload>
+	<onunload>CancelAlarm(crossbar_sounds,silent)</onunload>
 	<controls>
 		<include>DefaultBackground</include>
 		<include>CrossBarClock</include>
@@ -54,14 +55,14 @@
 					<onclick>noop</onclick>
 				</item>
 				<item>
-					<label>TV</label>
+					<label>$LOCALIZE[31700]</label>
 					<icon>crossbar/icons/tv.png</icon>
 					<property name="id">tv</property>
 					<onclick>noop</onclick>
 					<visible>System.Platform.Android | System.HasPVRAddon</visible>
 				</item>
 				<item>
-					<label>Apps</label>
+					<label>$LOCALIZE[31701]</label>
 					<icon>crossbar/icons/apps.png</icon>
 					<property name="id">apps</property>
 					<onclick>noop</onclick>
@@ -104,35 +105,35 @@
 				<!-- settings -->
 				<item>
 					<label>$LOCALIZE[5]</label>
-					<label2>Kodi settings</label2>
+					<label2>$LOCALIZE[31702]</label2>
 					<icon>crossbar/icons/settings.png</icon>
 					<onclick>ActivateWindow(Settings)</onclick>
 					<visible>String.IsEqual(Container(7000).ListItem.Property(id),settings)</visible>
 				</item>
 				<item>
 					<label>$LOCALIZE[166]</label>
-					<label2>Skin settings</label2>
+					<label2>$LOCALIZE[31703]</label2>
 					<icon>crossbar/icons/settings.png</icon>
 					<onclick>ActivateWindow(SkinSettings)</onclick>
 					<visible>String.IsEqual(Container(7000).ListItem.Property(id),settings)</visible>
 				</item>
 				<item>
-					<label>TV settings</label>
-					<label2>Android TV settings</label2>
+					<label>$LOCALIZE[31704]</label>
+					<label2>$LOCALIZE[31705]</label2>
 					<icon>crossbar/icons/tv.png</icon>
 					<onclick>StartAndroidActivity(com.android.tv.settings)</onclick>
 					<visible>String.IsEqual(Container(7000).ListItem.Property(id),settings) + [System.Platform.Android]</visible>
 				</item>
 				<item>
 					<label>$LOCALIZE[7]</label>
-					<label2>File manager</label2>
+					<label2>$LOCALIZE[31706]</label2>
 					<icon>crossbar/icons/folder.png</icon>
 					<onclick>ActivateWindow(FileManager)</onclick>
 					<visible>String.IsEqual(Container(7000).ListItem.Property(id),settings)</visible>
 				</item>
 				<item>
 					<label>$LOCALIZE[130]</label>
-					<label2>System information</label2>
+					<label2>$LOCALIZE[31707]</label2>
 					<icon>crossbar/icons/network.png</icon>
 					<onclick>ActivateWindow(SystemInfo)</onclick>
 					<visible>String.IsEqual(Container(7000).ListItem.Property(id),settings)</visible>
@@ -140,7 +141,7 @@
 				<!-- photo -->
 				<item>
 					<label>$LOCALIZE[1]</label>
-					<label2>Picture sources</label2>
+					<label2>$LOCALIZE[31708]</label2>
 					<icon>crossbar/icons/photo.png</icon>
 					<onclick>ActivateWindow(Pictures,sources://pictures/,return)</onclick>
 					<visible>String.IsEqual(Container(7000).ListItem.Property(id),photo)</visible>
@@ -166,7 +167,7 @@
 				</item>
 				<item>
 					<label>$LOCALIZE[744]</label>
-					<label2>Music sources</label2>
+					<label2>$LOCALIZE[31709]</label2>
 					<icon>crossbar/icons/folder.png</icon>
 					<onclick>ActivateWindow(Music,sources://music/,return)</onclick>
 					<visible>String.IsEqual(Container(7000).ListItem.Property(id),music)</visible>
@@ -186,61 +187,61 @@
 				</item>
 				<item>
 					<label>$LOCALIZE[626]</label>
-					<label2>Continue watching</label2>
+					<label2>$LOCALIZE[31710]</label2>
 					<icon>crossbar/icons/tvshows.png</icon>
 					<onclick>ActivateWindow(Videos,videodb://inprogresstvshows,return)</onclick>
 					<visible>String.IsEqual(Container(7000).ListItem.Property(id),video) + [Library.HasContent(tvshows)]</visible>
 				</item>
 				<item>
 					<label>$LOCALIZE[744]</label>
-					<label2>Video sources</label2>
+					<label2>$LOCALIZE[31711]</label2>
 					<icon>crossbar/icons/folder.png</icon>
 					<onclick>ActivateWindow(Videos,sources://video/,return)</onclick>
 					<visible>String.IsEqual(Container(7000).ListItem.Property(id),video)</visible>
 				</item>
 				<!-- tv -->
 				<item>
-					<label>Live TV</label>
-					<label2>Antenna channels</label2>
+					<label>$LOCALIZE[31712]</label>
+					<label2>$LOCALIZE[31713]</label2>
 					<icon>crossbar/icons/livetv.png</icon>
 					<onclick>StartAndroidActivity(com.sony.dtv.tvx)</onclick>
 					<visible>String.IsEqual(Container(7000).ListItem.Property(id),tv) + [System.Platform.Android]</visible>
 				</item>
 				<item>
-					<label>HDMI 1</label>
+					<label>$LOCALIZE[31714] 1</label>
 					<icon>crossbar/icons/hdmi.png</icon>
 					<onclick>StartAndroidActivity(com.sony.dtv.tvx,android.intent.action.VIEW,vnd.android.cursor.item/channel,content://android.media.tv/passthrough/com.sony.dtv.tvinput.external%2F.ExternalTvInputService%2FHW1)</onclick>
 					<visible>String.IsEqual(Container(7000).ListItem.Property(id),tv) + [System.Platform.Android]</visible>
 				</item>
 				<item>
-					<label>HDMI 2</label>
+					<label>$LOCALIZE[31714] 2</label>
 					<icon>crossbar/icons/hdmi.png</icon>
 					<onclick>StartAndroidActivity(com.sony.dtv.tvx,android.intent.action.VIEW,vnd.android.cursor.item/channel,content://android.media.tv/passthrough/com.sony.dtv.tvinput.external%2F.ExternalTvInputService%2FHW2)</onclick>
 					<visible>String.IsEqual(Container(7000).ListItem.Property(id),tv) + [System.Platform.Android]</visible>
 				</item>
 				<item>
-					<label>HDMI 3</label>
+					<label>$LOCALIZE[31714] 3</label>
 					<icon>crossbar/icons/hdmi.png</icon>
 					<onclick>StartAndroidActivity(com.sony.dtv.tvx,android.intent.action.VIEW,vnd.android.cursor.item/channel,content://android.media.tv/passthrough/com.sony.dtv.tvinput.external%2F.ExternalTvInputService%2FHW3)</onclick>
 					<visible>String.IsEqual(Container(7000).ListItem.Property(id),tv) + [System.Platform.Android]</visible>
 				</item>
 				<item>
-					<label>HDMI 4</label>
+					<label>$LOCALIZE[31714] 4</label>
 					<icon>crossbar/icons/hdmi.png</icon>
 					<onclick>StartAndroidActivity(com.sony.dtv.tvx,android.intent.action.VIEW,vnd.android.cursor.item/channel,content://android.media.tv/passthrough/com.sony.dtv.tvinput.external%2F.ExternalTvInputService%2FHW4)</onclick>
 					<visible>String.IsEqual(Container(7000).ListItem.Property(id),tv) + [System.Platform.Android]</visible>
 				</item>
 				<item>
-					<label>Kodi Live TV</label>
-					<label2>Kodi PVR</label2>
+					<label>$LOCALIZE[31715]</label>
+					<label2>$LOCALIZE[31716]</label2>
 					<icon>crossbar/icons/livetv.png</icon>
 					<onclick>ActivateWindow(TVChannels)</onclick>
 					<visible>String.IsEqual(Container(7000).ListItem.Property(id),tv) + [System.HasPVRAddon]</visible>
 				</item>
 				<!-- apps -->
 				<item>
-					<label>Get more apps</label>
-					<label2>Google Play Store</label2>
+					<label>$LOCALIZE[31717]</label>
+					<label2>$LOCALIZE[31718]</label2>
 					<icon>crossbar/icons/store.png</icon>
 					<onclick>StartAndroidActivity(com.android.vending)</onclick>
 					<visible>String.IsEqual(Container(7000).ListItem.Property(id),apps) + [System.Platform.Android]</visible>
@@ -271,8 +272,8 @@
 					<visible>String.IsEqual(Container(7000).ListItem.Property(id),addons)</visible>
 				</item>
 				<item>
-					<label>Add-on browser</label>
-					<label2>Install, update and manage add-ons</label2>
+					<label>$LOCALIZE[31719]</label>
+					<label2>$LOCALIZE[31720]</label2>
 					<icon>crossbar/icons/addons.png</icon>
 					<onclick>ActivateWindow(AddonBrowser)</onclick>
 					<visible>String.IsEqual(Container(7000).ListItem.Property(id),addons)</visible>
@@ -280,7 +281,7 @@
 				<!-- power -->
 				<item>
 					<label>$LOCALIZE[33060]</label>
-					<label2>Power options</label2>
+					<label2>$LOCALIZE[31721]</label2>
 					<icon>crossbar/icons/power.png</icon>
 					<onclick>ActivateWindow(ShutdownMenu)</onclick>
 					<visible>String.IsEqual(Container(7000).ListItem.Property(id),power)</visible>

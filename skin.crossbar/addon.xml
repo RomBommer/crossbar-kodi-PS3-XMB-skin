@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<addon id="skin.crossbar" version="0.3.1" name="CrossBar" provider-name="CrossBar contributors">
+<addon id="skin.crossbar" version="0.3.2" name="CrossBar" provider-name="CrossBar contributors">
 	<requires>
 		<import addon="xbmc.gui" version="5.17.0"/>
 	</requires>

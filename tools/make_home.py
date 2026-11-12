@@ -17,6 +17,19 @@ SONY_INPUT = ("StartAndroidActivity(com.sony.dtv.tvx,android.intent.action.VIEW,
               "vnd.android.cursor.item/channel,content://android.media.tv/passthrough/"
               "com.sony.dtv.tvinput.external%2F.ExternalTvInputService%2FHW{n})")
 
+# Every new English label has an id in language/resource.language.en_gb/strings.po.
+STRINGS = {'TV': 31700, 'Apps': 31701, 'Kodi settings': 31702, 'Skin settings': 31703, 'TV settings': 31704, 'Android TV settings': 31705, 'File manager': 31706, 'System information': 31707, 'Picture sources': 31708, 'Music sources': 31709, 'Continue watching': 31710, 'Video sources': 31711, 'Live TV': 31712, 'Antenna channels': 31713, 'HDMI': 31714, 'Kodi Live TV': 31715, 'Kodi PVR': 31716, 'Get more apps': 31717, 'Google Play Store': 31718, 'Add-on browser': 31719, 'Install, update and manage add-ons': 31720, 'Power options': 31721}
+
+
+def loc(text):
+    """Kodi $LOCALIZE label for a table entry; stock $LOCALIZE labels pass through."""
+    if not text or text.startswith("$"):
+        return text
+    if text.startswith("HDMI "):
+        return "$LOCALIZE[%d] %s" % (STRINGS["HDMI"], text[5:])
+    return "$LOCALIZE[%d]" % STRINGS[text]
+
+
 # (id, label, icon, bar visibility)
 CATEGORIES = [
     ("settings", "$LOCALIZE[5]", "settings", None),
@@ -82,9 +95,9 @@ FIRST, LAST = CATEGORIES[0][0], CATEGORIES[-1][0]
 
 def item(label, label2, icon, onclick, visible, indent):
     t = "\t" * indent
-    out = [t + "<item>", t + "\t<label>%s</label>" % escape(label)]
+    out = [t + "<item>", t + "\t<label>%s</label>" % escape(loc(label))]
     if label2:
-        out.append(t + "\t<label2>%s</label2>" % escape(label2))
+        out.append(t + "\t<label2>%s</label2>" % escape(loc(label2)))
     out.append(t + "\t<icon>crossbar/icons/%s.png</icon>" % icon)
     out.append(t + "\t<onclick>%s</onclick>" % escape(onclick))
     if visible:
@@ -106,6 +119,7 @@ def main():
     a('\t<onload condition="String.IsEmpty(Window(home).Property(crossbar_init)) + !System.HasActiveModalDialog">SetFocus(7000,3,absolute)</onload>')
     a('\t<onload condition="!System.HasActiveModalDialog">SetProperty(crossbar_init,1,home)</onload>')
     a('\t<onload condition="!Skin.HasSetting(crossbar_sounds_offered) + System.HasAddon(resource.uisounds.crossbar) + !System.HasActiveModalDialog">AlarmClock(crossbar_sounds,ActivateWindow(1120),00:00:15,silent)</onload>')
+    a('\t<onunload>CancelAlarm(crossbar_sounds,silent)</onunload>')
     a("\t<controls>")
     a("\t\t<include>DefaultBackground</include>")
     a("\t\t<include>CrossBarClock</include>")
@@ -131,7 +145,7 @@ def main():
     a("\t\t\t<content>")
     for cid, label, icon, vis in CATEGORIES:
         a("\t\t\t\t<item>")
-        a("\t\t\t\t\t<label>%s</label>" % escape(label))
+        a("\t\t\t\t\t<label>%s</label>" % escape(loc(label)))
         a("\t\t\t\t\t<icon>crossbar/icons/%s.png</icon>" % icon)
         a('\t\t\t\t\t<property name="id">%s</property>' % cid)
         a("\t\t\t\t\t<onclick>noop</onclick>")

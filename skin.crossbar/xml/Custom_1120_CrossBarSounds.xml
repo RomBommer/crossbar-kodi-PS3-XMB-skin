@@ -4,8 +4,8 @@
 	<defaultcontrol always="true">1191</defaultcontrol>
 	<include>Animation_DialogPopupOpenClose</include>
 	<depth>DepthDialog+</depth>
-	<!-- Never sit on top of another dialog (Kodi's 10 s keep-this-skin confirm reverts the skin if it loses focus) or a playing video. The offer is not marked done, so Home offers it again later. -->
-	<onload condition="Window.IsActive(yesnodialog) | Window.IsActive(okdialog) | Window.IsActive(selectdialog) | Window.IsActive(progressdialog) | Window.IsActive(busydialog) | Window.IsActive(fullscreenvideo) | Player.HasVideo">Dialog.Close(1120,true)</onload>
+	<!-- Never sit on top of another dialog or menu (Kodi's 10 s keep-this-skin confirm reverts the skin if it loses focus) or a playing video. The offer is not marked done, so Home offers it again later. -->
+	<onload condition="Window.IsActive(yesnodialog) | Window.IsActive(okdialog) | Window.IsActive(selectdialog) | Window.IsActive(progressdialog) | Window.IsActive(busydialog) | Window.IsActive(busydialognocancel) | Window.IsActive(extendedprogressdialog) | Window.IsActive(contextmenu) | Window.IsActive(virtualkeyboard) | Window.IsActive(numericinput) | Window.IsActive(shutdownmenu) | Window.IsActive(textviewer) | Window.IsActive(filebrowser) | Window.IsActive(mediasource) | Window.IsActive(addonsettings) | Window.IsActive(addoninformation) | Window.IsActive(movieinformation) | Window.IsActive(musicinformation) | Window.IsActive(songinformation) | Window.IsActive(sliderdialog) | Window.IsActive(subtitlesearch) | Window.IsActive(dialogcolorpicker) | Window.IsActive(smartplaylisteditor) | Window.IsActive(pvrguideinfo) | Window.IsActive(gamecontrollers) | Window.IsActive(fullscreenvideo) | Player.HasVideo">Dialog.Close(1120,true)</onload>
 	<controls>
 		<control type="group">
 			<height>400</height>
@@ -15,7 +15,7 @@
 			<include content="DialogBackgroundCommons">
 				<param name="width" value="915" />
 				<param name="height" value="380" />
-				<param name="header_label" value="CrossBar menu sounds" />
+				<param name="header_label" value="$LOCALIZE[31760]" />
 				<param name="header_id" value="1" />
 			</include>
 			<control type="textbox">
@@ -23,7 +23,7 @@
 				<top>82</top>
 				<width>855</width>
 				<height>190</height>
-				<label>The CrossBar sound pack is installed. Use it for the menu sounds? On the next screen pick "CrossBar UI Sounds". You can change this later in Skin Settings.</label>
+				<label>$LOCALIZE[31761]</label>
 			</control>
 			<control type="grouplist" id="1190">
 				<orientation>horizontal</orientation>

@@ -1,3 +1,7 @@
+[B]CrossBar 0.3.2[/B]
+- All new menu text is translatable (strings.po ids 31700-31761)
+- Sound-pack offer only opens while Home is still on screen, and never over a menu or dialog
+
 [B]CrossBar 0.3.1[/B]
 - Sound-pack offer waits 15 seconds and never opens over another dialog or a video
 - The offer is only marked done when Yes or No is pressed

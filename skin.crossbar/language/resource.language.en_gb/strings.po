@@ -921,3 +921,208 @@ msgstr ""
 msgctxt "#31611"
 msgid "System"
 msgstr ""
+
+#: /xml/Home.xml
+msgctxt "#31700"
+msgid "TV"
+msgstr ""
+
+#: /xml/Home.xml
+msgctxt "#31701"
+msgid "Apps"
+msgstr ""
+
+#: /xml/Home.xml
+msgctxt "#31702"
+msgid "Kodi settings"
+msgstr ""
+
+#: /xml/Home.xml
+msgctxt "#31703"
+msgid "Skin settings"
+msgstr ""
+
+#: /xml/Home.xml
+msgctxt "#31704"
+msgid "TV settings"
+msgstr ""
+
+#: /xml/Home.xml
+msgctxt "#31705"
+msgid "Android TV settings"
+msgstr ""
+
+#: /xml/Home.xml
+msgctxt "#31706"
+msgid "File manager"
+msgstr ""
+
+#: /xml/Home.xml
+msgctxt "#31707"
+msgid "System information"
+msgstr ""
+
+#: /xml/Home.xml
+msgctxt "#31708"
+msgid "Picture sources"
+msgstr ""
+
+#: /xml/Home.xml
+msgctxt "#31709"
+msgid "Music sources"
+msgstr ""
+
+#: /xml/Home.xml
+msgctxt "#31710"
+msgid "Continue watching"
+msgstr ""
+
+#: /xml/Home.xml
+msgctxt "#31711"
+msgid "Video sources"
+msgstr ""
+
+#: /xml/Home.xml
+msgctxt "#31712"
+msgid "Live TV"
+msgstr ""
+
+#: /xml/Home.xml
+msgctxt "#31713"
+msgid "Antenna channels"
+msgstr ""
+
+#: /xml/Home.xml
+msgctxt "#31714"
+msgid "HDMI"
+msgstr ""
+
+#: /xml/Home.xml
+msgctxt "#31715"
+msgid "Kodi Live TV"
+msgstr ""
+
+#: /xml/Home.xml
+msgctxt "#31716"
+msgid "Kodi PVR"
+msgstr ""
+
+#: /xml/Home.xml
+msgctxt "#31717"
+msgid "Get more apps"
+msgstr ""
+
+#: /xml/Home.xml
+msgctxt "#31718"
+msgid "Google Play Store"
+msgstr ""
+
+#: /xml/Home.xml
+msgctxt "#31719"
+msgid "Add-on browser"
+msgstr ""
+
+#: /xml/Home.xml
+msgctxt "#31720"
+msgid "Install, update and manage add-ons"
+msgstr ""
+
+#: /xml/Home.xml
+msgctxt "#31721"
+msgid "Power options"
+msgstr ""
+
+#: /xml/Includes_CrossBar.xml
+msgctxt "#31730"
+msgid "Silver"
+msgstr ""
+
+#: /xml/Includes_CrossBar.xml
+msgctxt "#31731"
+msgid "Gold"
+msgstr ""
+
+#: /xml/Includes_CrossBar.xml
+msgctxt "#31732"
+msgid "Light green"
+msgstr ""
+
+#: /xml/Includes_CrossBar.xml
+msgctxt "#31733"
+msgid "Pink"
+msgstr ""
+
+#: /xml/Includes_CrossBar.xml
+msgctxt "#31734"
+msgid "Green"
+msgstr ""
+
+#: /xml/Includes_CrossBar.xml
+msgctxt "#31735"
+msgid "Purple"
+msgstr ""
+
+#: /xml/Includes_CrossBar.xml
+msgctxt "#31736"
+msgid "Teal"
+msgstr ""
+
+#: /xml/Includes_CrossBar.xml
+msgctxt "#31737"
+msgid "Blue"
+msgstr ""
+
+#: /xml/Includes_CrossBar.xml
+msgctxt "#31738"
+msgid "Violet"
+msgstr ""
+
+#: /xml/Includes_CrossBar.xml
+msgctxt "#31739"
+msgid "Amber"
+msgstr ""
+
+#: /xml/Includes_CrossBar.xml
+msgctxt "#31740"
+msgid "Brown"
+msgstr ""
+
+#: /xml/Includes_CrossBar.xml
+msgctxt "#31741"
+msgid "Red"
+msgstr ""
+
+#: /xml/Includes_CrossBar.xml
+msgctxt "#31742"
+msgid "Changes each month"
+msgstr ""
+
+#: /xml/SkinSettings.xml
+msgctxt "#31750"
+msgid "CrossBar: animated wave background"
+msgstr ""
+
+#: /xml/SkinSettings.xml
+msgctxt "#31751"
+msgid "CrossBar: dim the background from 7 PM to 6 AM"
+msgstr ""
+
+#: /xml/SkinSettings.xml
+msgctxt "#31752"
+msgid "CrossBar: background colour"
+msgstr ""
+
+#: /xml/SkinSettings.xml
+msgctxt "#31753"
+msgid "CrossBar: menu sounds"
+msgstr ""
+
+#: /xml/Custom_1120_CrossBarSounds.xml
+msgctxt "#31760"
+msgid "CrossBar menu sounds"
+msgstr ""
+
+#: /xml/Custom_1120_CrossBarSounds.xml
+msgctxt "#31761"
+msgid "The CrossBar sound pack is installed. Use it for the menu sounds? On the next screen pick \"CrossBar UI Sounds\". You can change this later in Skin Settings."
+msgstr ""

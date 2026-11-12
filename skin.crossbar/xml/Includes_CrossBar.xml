@@ -162,19 +162,19 @@
 	</variable>
 
 	<variable name="CrossBarBgLabel">
-		<value condition="String.IsEqual(Skin.String(crossbar_bg),01)">Silver</value>
-		<value condition="String.IsEqual(Skin.String(crossbar_bg),02)">Gold</value>
-		<value condition="String.IsEqual(Skin.String(crossbar_bg),03)">Light green</value>
-		<value condition="String.IsEqual(Skin.String(crossbar_bg),04)">Pink</value>
-		<value condition="String.IsEqual(Skin.String(crossbar_bg),05)">Green</value>
-		<value condition="String.IsEqual(Skin.String(crossbar_bg),06)">Purple</value>
-		<value condition="String.IsEqual(Skin.String(crossbar_bg),07)">Teal</value>
-		<value condition="String.IsEqual(Skin.String(crossbar_bg),08)">Blue</value>
-		<value condition="String.IsEqual(Skin.String(crossbar_bg),09)">Violet</value>
-		<value condition="String.IsEqual(Skin.String(crossbar_bg),10)">Amber</value>
-		<value condition="String.IsEqual(Skin.String(crossbar_bg),11)">Brown</value>
-		<value condition="String.IsEqual(Skin.String(crossbar_bg),12)">Red</value>
-		<value>Changes each month</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),01)">$LOCALIZE[31730]</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),02)">$LOCALIZE[31731]</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),03)">$LOCALIZE[31732]</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),04)">$LOCALIZE[31733]</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),05)">$LOCALIZE[31734]</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),06)">$LOCALIZE[31735]</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),07)">$LOCALIZE[31736]</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),08)">$LOCALIZE[31737]</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),09)">$LOCALIZE[31738]</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),10)">$LOCALIZE[31739]</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),11)">$LOCALIZE[31740]</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),12)">$LOCALIZE[31741]</value>
+		<value>$LOCALIZE[31742]</value>
 	</variable>
 
 	<!-- Apps directory path: only while the Apps category is selected -->

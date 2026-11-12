@@ -30,19 +30,19 @@
 				<ondown>700</ondown>
 				<visible>Container(9000).HasFocus(1)</visible>
 				<control type="radiobutton" id="790">
-					<label>CrossBar: animated wave background</label>
+					<label>$LOCALIZE[31750]</label>
 					<include>DefaultSettingButton</include>
 					<selected>!Skin.HasSetting(crossbar_no_wave)</selected>
 					<onclick>Skin.ToggleSetting(crossbar_no_wave)</onclick>
 				</control>
 				<control type="radiobutton" id="791">
-					<label>CrossBar: dim the background from 7 PM to 6 AM</label>
+					<label>$LOCALIZE[31751]</label>
 					<include>DefaultSettingButton</include>
 					<selected>!Skin.HasSetting(crossbar_no_night_dim)</selected>
 					<onclick>Skin.ToggleSetting(crossbar_no_night_dim)</onclick>
 				</control>
 				<control type="button" id="792">
-					<label>CrossBar: background colour</label>
+					<label>$LOCALIZE[31752]</label>
 					<label2>$VAR[CrossBarBgLabel]</label2>
 					<include>DefaultSettingButton</include>
 					<onclick condition="String.IsEqual(Skin.String(crossbar_bg),12)">Skin.Reset(crossbar_bg)</onclick>
@@ -60,7 +60,7 @@
 					<onclick condition="String.IsEmpty(Skin.String(crossbar_bg))">Skin.SetString(crossbar_bg,01)</onclick>
 				</control>
 				<control type="button" id="793">
-					<label>CrossBar: menu sounds</label>
+					<label>$LOCALIZE[31753]</label>
 					<label2>Choose</label2>
 					<include>DefaultSettingButton</include>
 					<onclick>Addon.Default.Set(kodi.resource.uisounds)</onclick>
