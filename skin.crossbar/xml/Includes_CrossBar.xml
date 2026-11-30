@@ -18,7 +18,8 @@
 		</control>
 		<control type="group" id="7050">
 			<depth>DepthBackground</depth>
-			<visible>!Skin.HasSetting(crossbar_no_wave)</visible>
+			<!-- Wave stops while a video plays: no extra GPU load during playback -->
+			<visible>!Skin.HasSetting(crossbar_no_wave) + !Player.HasVideo</visible>
 			<include content="CrossBarWaveLayer">
 				<param name="texture" value="crossbar/wave/wave1.png"/>
 				<param name="time" value="60000"/>

@@ -1,7 +1,7 @@
 # Kodi Media Center language file
-# Addon Name: Estuary
-# Addon id: skin.estuary
-# Addon Provider: phil65, Ichabod Fletchman
+# Addon Name: CrossBar
+# Addon id: skin.crossbar
+# Addon Provider: CrossBar contributors (based on Estuary by phil65, Ichabod Fletchman)
 msgid ""
 msgstr ""
 "Project-Id-Version: KODI Main\n"
@@ -989,7 +989,7 @@ msgstr ""
 
 #: /xml/Home.xml
 msgctxt "#31713"
-msgid "Antenna channels"
+msgid "Sony TV app, last input"
 msgstr ""
 
 #: /xml/Home.xml

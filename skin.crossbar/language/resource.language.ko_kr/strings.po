@@ -1,6 +1,6 @@
 # Kodi Media Center language file
-# Addon Name: Estuary
-# Addon id: skin.estuary
+# Addon Name: CrossBar
+# Addon id: skin.crossbar
 # Addon Provider: Team Kodi
 msgid ""
 msgstr ""

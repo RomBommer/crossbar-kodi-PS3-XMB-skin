@@ -16,6 +16,9 @@ CrossBar is not affiliated with, endorsed by, or connected to Sony Interactive
 Entertainment or Sony Group Corporation. No Sony code, firmware, artwork or sounds
 are included.
 
+Estuary ships inside the Kodi source tree, which Kodi provides under
+SPDX-License-Identifier: GPL-2.0-or-later (Kodi LICENSE.md). CrossBar follows that.
+
 The original Estuary license text follows.
 
 ----------------------------------------------------------------------------

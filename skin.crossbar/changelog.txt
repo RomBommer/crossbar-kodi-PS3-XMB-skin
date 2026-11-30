@@ -1,3 +1,10 @@
+[B]CrossBar 0.3.4[/B]
+- TV settings tile opens Android TV settings by action (the settings app has no launcher entry)
+- Live TV tile labelled for what it does: opens the Sony TV app on the last input
+- Wave background pauses while a video plays
+- Removed the unused Estuary background images
+- Translation file headers name CrossBar
+
 [B]CrossBar 0.3.3[/B]
 - Last hardcoded word in Skin Settings ("Choose") is now translatable
 

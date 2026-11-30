@@ -121,7 +121,7 @@
 					<label>$LOCALIZE[31704]</label>
 					<label2>$LOCALIZE[31705]</label2>
 					<icon>crossbar/icons/tv.png</icon>
-					<onclick>StartAndroidActivity(com.android.tv.settings)</onclick>
+					<onclick>StartAndroidActivity(com.android.tv.settings,android.settings.SETTINGS)</onclick>
 					<visible>String.IsEqual(Container(7000).ListItem.Property(id),settings) + [System.Platform.Android]</visible>
 				</item>
 				<item>
