@@ -989,7 +989,7 @@ msgstr ""
 
 #: /xml/Home.xml
 msgctxt "#31713"
-msgid "Sony TV app, last input"
+msgid "Sony TV app"
 msgstr ""
 
 #: /xml/Home.xml

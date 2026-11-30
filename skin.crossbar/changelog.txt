@@ -1,6 +1,9 @@
+[B]CrossBar 0.3.5[/B]
+- Live TV tile labelled "Sony TV app" (what it opens)
+
 [B]CrossBar 0.3.4[/B]
 - TV settings tile opens Android TV settings by action (the settings app has no launcher entry)
-- Live TV tile labelled for what it does: opens the Sony TV app on the last input
+- Live TV tile no longer claims antenna channels
 - Wave background pauses while a video plays
 - Removed the unused Estuary background images
 - Translation file headers name CrossBar

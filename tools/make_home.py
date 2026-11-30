@@ -18,7 +18,7 @@ SONY_INPUT = ("StartAndroidActivity(com.sony.dtv.tvx,android.intent.action.VIEW,
               "com.sony.dtv.tvinput.external%2F.ExternalTvInputService%2FHW{n})")
 
 # Every new English label has an id in language/resource.language.en_gb/strings.po.
-STRINGS = {'TV': 31700, 'Apps': 31701, 'Kodi settings': 31702, 'Skin settings': 31703, 'TV settings': 31704, 'Android TV settings': 31705, 'File manager': 31706, 'System information': 31707, 'Picture sources': 31708, 'Music sources': 31709, 'Continue watching': 31710, 'Video sources': 31711, 'Live TV': 31712, 'Sony TV app, last input': 31713, 'HDMI': 31714, 'Kodi Live TV': 31715, 'Kodi PVR': 31716, 'Get more apps': 31717, 'Google Play Store': 31718, 'Add-on browser': 31719, 'Install, update and manage add-ons': 31720, 'Power options': 31721}
+STRINGS = {'TV': 31700, 'Apps': 31701, 'Kodi settings': 31702, 'Skin settings': 31703, 'TV settings': 31704, 'Android TV settings': 31705, 'File manager': 31706, 'System information': 31707, 'Picture sources': 31708, 'Music sources': 31709, 'Continue watching': 31710, 'Video sources': 31711, 'Live TV': 31712, 'Sony TV app': 31713, 'HDMI': 31714, 'Kodi Live TV': 31715, 'Kodi PVR': 31716, 'Get more apps': 31717, 'Google Play Store': 31718, 'Add-on browser': 31719, 'Install, update and manage add-ons': 31720, 'Power options': 31721}
 
 
 def loc(text):
@@ -67,7 +67,7 @@ ITEMS = {
         ("$LOCALIZE[744]", "Video sources", "folder", "ActivateWindow(Videos,sources://video/,return)", None),
     ],
     "tv": [
-        ("Live TV", "Sony TV app, last input", "livetv", "StartAndroidActivity(com.sony.dtv.tvx)", ANDROID),
+        ("Live TV", "Sony TV app", "livetv", "StartAndroidActivity(com.sony.dtv.tvx)", ANDROID),
     ] + [
         ("HDMI %d" % n, "", "hdmi", SONY_INPUT.format(n=n), ANDROID) for n in (1, 2, 3, 4)
     ] + [
