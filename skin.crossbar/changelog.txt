@@ -1,3 +1,6 @@
+[B]CrossBar 0.3.6[/B]
+- Background colour setting: new "Changes each week" and "Changes each day" options
+
 [B]CrossBar 0.3.5[/B]
 - Live TV tile labelled "Sony TV app" (what it opens)
 

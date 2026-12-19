@@ -1097,6 +1097,14 @@ msgctxt "#31742"
 msgid "Changes each month"
 msgstr ""
 
+msgctxt "#31743"
+msgid "Changes each week"
+msgstr ""
+
+msgctxt "#31744"
+msgid "Changes each day"
+msgstr ""
+
 #: /xml/SkinSettings.xml
 msgctxt "#31750"
 msgid "CrossBar: animated wave background"

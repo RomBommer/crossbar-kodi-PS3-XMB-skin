@@ -158,7 +158,74 @@
 
 	<!-- Background colour: a fixed colour from Skin Settings, else this month's -->
 	<variable name="CrossBarBgTexture">
-		<value condition="!String.IsEmpty(Skin.String(crossbar_bg))">crossbar/bg/month$INFO[Skin.String(crossbar_bg)].jpg</value>
+		<!-- Daily: day of the month, 12 colours in turn (1, 13, 25 = colour 1) -->
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),day) + [String.IsEqual(System.Date(d),1) | String.IsEqual(System.Date(d),13) | String.IsEqual(System.Date(d),25)]">crossbar/bg/month01.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),day) + [String.IsEqual(System.Date(d),2) | String.IsEqual(System.Date(d),14) | String.IsEqual(System.Date(d),26)]">crossbar/bg/month02.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),day) + [String.IsEqual(System.Date(d),3) | String.IsEqual(System.Date(d),15) | String.IsEqual(System.Date(d),27)]">crossbar/bg/month03.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),day) + [String.IsEqual(System.Date(d),4) | String.IsEqual(System.Date(d),16) | String.IsEqual(System.Date(d),28)]">crossbar/bg/month04.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),day) + [String.IsEqual(System.Date(d),5) | String.IsEqual(System.Date(d),17) | String.IsEqual(System.Date(d),29)]">crossbar/bg/month05.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),day) + [String.IsEqual(System.Date(d),6) | String.IsEqual(System.Date(d),18) | String.IsEqual(System.Date(d),30)]">crossbar/bg/month06.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),day) + [String.IsEqual(System.Date(d),7) | String.IsEqual(System.Date(d),19) | String.IsEqual(System.Date(d),31)]">crossbar/bg/month07.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),day) + [String.IsEqual(System.Date(d),8) | String.IsEqual(System.Date(d),20)]">crossbar/bg/month08.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),day) + [String.IsEqual(System.Date(d),9) | String.IsEqual(System.Date(d),21)]">crossbar/bg/month09.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),day) + [String.IsEqual(System.Date(d),10) | String.IsEqual(System.Date(d),22)]">crossbar/bg/month10.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),day) + [String.IsEqual(System.Date(d),11) | String.IsEqual(System.Date(d),23)]">crossbar/bg/month11.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),day) + [String.IsEqual(System.Date(d),12) | String.IsEqual(System.Date(d),24)]">crossbar/bg/month12.jpg</value>
+		<!-- Weekly: 7-day weeks from January 1, 12 colours in turn; System.Date(start,end) is start inclusive, end exclusive -->
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(01-01,01-08)">crossbar/bg/month01.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(01-08,01-15)">crossbar/bg/month02.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(01-15,01-22)">crossbar/bg/month03.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(01-22,01-29)">crossbar/bg/month04.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(01-29,02-05)">crossbar/bg/month05.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(02-05,02-12)">crossbar/bg/month06.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(02-12,02-19)">crossbar/bg/month07.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(02-19,02-26)">crossbar/bg/month08.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(02-26,03-05)">crossbar/bg/month09.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(03-05,03-12)">crossbar/bg/month10.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(03-12,03-19)">crossbar/bg/month11.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(03-19,03-26)">crossbar/bg/month12.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(03-26,04-02)">crossbar/bg/month01.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(04-02,04-09)">crossbar/bg/month02.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(04-09,04-16)">crossbar/bg/month03.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(04-16,04-23)">crossbar/bg/month04.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(04-23,04-30)">crossbar/bg/month05.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(04-30,05-07)">crossbar/bg/month06.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(05-07,05-14)">crossbar/bg/month07.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(05-14,05-21)">crossbar/bg/month08.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(05-21,05-28)">crossbar/bg/month09.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(05-28,06-04)">crossbar/bg/month10.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(06-04,06-11)">crossbar/bg/month11.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(06-11,06-18)">crossbar/bg/month12.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(06-18,06-25)">crossbar/bg/month01.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(06-25,07-02)">crossbar/bg/month02.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(07-02,07-09)">crossbar/bg/month03.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(07-09,07-16)">crossbar/bg/month04.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(07-16,07-23)">crossbar/bg/month05.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(07-23,07-30)">crossbar/bg/month06.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(07-30,08-06)">crossbar/bg/month07.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(08-06,08-13)">crossbar/bg/month08.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(08-13,08-20)">crossbar/bg/month09.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(08-20,08-27)">crossbar/bg/month10.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(08-27,09-03)">crossbar/bg/month11.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(09-03,09-10)">crossbar/bg/month12.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(09-10,09-17)">crossbar/bg/month01.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(09-17,09-24)">crossbar/bg/month02.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(09-24,10-01)">crossbar/bg/month03.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(10-01,10-08)">crossbar/bg/month04.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(10-08,10-15)">crossbar/bg/month05.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(10-15,10-22)">crossbar/bg/month06.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(10-22,10-29)">crossbar/bg/month07.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(10-29,11-05)">crossbar/bg/month08.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(11-05,11-12)">crossbar/bg/month09.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(11-12,11-19)">crossbar/bg/month10.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(11-19,11-26)">crossbar/bg/month11.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(11-26,12-03)">crossbar/bg/month12.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(12-03,12-10)">crossbar/bg/month01.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(12-10,12-17)">crossbar/bg/month02.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(12-17,12-24)">crossbar/bg/month03.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(12-24,12-31)">crossbar/bg/month04.jpg</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week) + System.Date(12-31,01-01)">crossbar/bg/month05.jpg</value>
+		<value condition="!String.IsEmpty(Skin.String(crossbar_bg)) + !String.IsEqual(Skin.String(crossbar_bg),week) + !String.IsEqual(Skin.String(crossbar_bg),day)">crossbar/bg/month$INFO[Skin.String(crossbar_bg)].jpg</value>
 		<value>crossbar/bg/month$INFO[System.Date(mm)].jpg</value>
 	</variable>
 
@@ -175,6 +242,8 @@
 		<value condition="String.IsEqual(Skin.String(crossbar_bg),10)">$LOCALIZE[31739]</value>
 		<value condition="String.IsEqual(Skin.String(crossbar_bg),11)">$LOCALIZE[31740]</value>
 		<value condition="String.IsEqual(Skin.String(crossbar_bg),12)">$LOCALIZE[31741]</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),week)">$LOCALIZE[31743]</value>
+		<value condition="String.IsEqual(Skin.String(crossbar_bg),day)">$LOCALIZE[31744]</value>
 		<value>$LOCALIZE[31742]</value>
 	</variable>
 

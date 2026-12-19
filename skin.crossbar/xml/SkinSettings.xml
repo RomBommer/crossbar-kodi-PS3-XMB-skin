@@ -57,7 +57,9 @@
 					<onclick condition="String.IsEqual(Skin.String(crossbar_bg),03)">Skin.SetString(crossbar_bg,04)</onclick>
 					<onclick condition="String.IsEqual(Skin.String(crossbar_bg),02)">Skin.SetString(crossbar_bg,03)</onclick>
 					<onclick condition="String.IsEqual(Skin.String(crossbar_bg),01)">Skin.SetString(crossbar_bg,02)</onclick>
-					<onclick condition="String.IsEmpty(Skin.String(crossbar_bg))">Skin.SetString(crossbar_bg,01)</onclick>
+					<onclick condition="String.IsEqual(Skin.String(crossbar_bg),day)">Skin.SetString(crossbar_bg,01)</onclick>
+					<onclick condition="String.IsEqual(Skin.String(crossbar_bg),week)">Skin.SetString(crossbar_bg,day)</onclick>
+					<onclick condition="String.IsEmpty(Skin.String(crossbar_bg))">Skin.SetString(crossbar_bg,week)</onclick>
 				</control>
 				<control type="button" id="793">
 					<label>$LOCALIZE[31753]</label>
