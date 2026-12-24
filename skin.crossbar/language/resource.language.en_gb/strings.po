@@ -17,15 +17,15 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgctxt "Addon Summary"
-msgid "Estuary skin by phil65. (Kodi's default skin)"
+msgid "Cross-layout home screen for TVs, with Android apps and TV inputs on the home menu."
 msgstr ""
 
 msgctxt "Addon Description"
-msgid "Estuary is the default skin for Kodi 17.0 and above. It attempts to be easy for first time Kodi users to understand and use."
+msgid "CrossBar puts categories across the screen and items down, over a slow animated wave. On Android TV it lists every installed app (new installs appear on their own) and switches TV inputs. Built on Estuary by phil65 and Ichabod Fletchman. Not affiliated with or endorsed by Sony."
 msgstr ""
 
 msgctxt "Addon Disclaimer"
-msgid "Estuary is the default skin for Kodi, removing it may cause issues"
+msgid "Not affiliated with or endorsed by Sony."
 msgstr ""
 
 #: /xml/Home.xml /xml/DialogSeekBar.xml
