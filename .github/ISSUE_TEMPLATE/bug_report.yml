@@ -1,0 +1,23 @@
+name: Bug report
+description: Something in CrossBar is broken or looks wrong
+labels: [bug]
+body:
+  - type: input
+    id: device
+    attributes: {label: Device, description: "TV or box model, or PC operating system", placeholder: "Sony XR-75X90L (Google TV, Android 12)"}
+    validations: {required: true}
+  - type: input
+    id: kodi
+    attributes: {label: Kodi version, placeholder: "21.2"}
+    validations: {required: true}
+  - type: input
+    id: crossbar
+    attributes: {label: CrossBar version, placeholder: "0.3.7"}
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes: {label: What happened, description: "What you pressed, what you expected, what you got. A photo of the screen helps."}
+    validations: {required: true}
+  - type: textarea
+    id: log
+    attributes: {label: Kodi log (optional), description: "Settings > System > Logging. Remove anything personal (paths, usernames, IP addresses) before pasting.", render: text}
