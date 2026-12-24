@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<addon id="skin.crossbar" version="0.3.6" name="CrossBar" provider-name="CrossBar contributors">
+<addon id="skin.crossbar" version="0.4.0" name="CrossBar" provider-name="CrossBar contributors">
 	<requires>
-		<import addon="xbmc.gui" version="5.17.0"/>
+		<import addon="xbmc.gui" version="5.18.0"/>
 	</requires>
 	<extension point="xbmc.gui.skin" debugging="false">
 		<res width="1920" height="1080" aspect="16:9" default="true" folder="xml" />

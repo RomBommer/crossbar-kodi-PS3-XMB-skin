@@ -250,7 +250,8 @@
 	<!-- Apps directory path: only while the Apps category is selected -->
 	<variable name="CrossBarAppsPath">
 		<value condition="String.IsEqual(Container(7000).ListItem.Property(id),apps)">androidapp://sources/apps/</value>
-		<!-- A blank path keeps the old items; a missing folder lists nothing and clears them -->
-		<value>special://skin/extras/crossbar-no-such-folder/</value>
+		<!-- A blank path keeps the old items. A smart playlist that matches nothing returns an
+		     empty list, which clears them without an error in the log. -->
+		<value>special://skin/playlists/crossbar_empty.xsp</value>
 	</variable>
 </includes>
