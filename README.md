@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/hero.gif" alt="CrossBar home screen: categories across, items down, over a slow wave" width="800">
+  <img src="docs/hero.gif" alt="Kodi 21 starting up into the CrossBar home screen: categories across, items down, over a slow wave" width="800">
 </p>
 
 # CrossBar
