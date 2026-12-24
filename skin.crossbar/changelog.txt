@@ -1,3 +1,7 @@
+[B]CrossBar 0.3.7[/B]
+- Leaving the Apps column no longer writes an error to the Kodi log
+- Removed the Estuary "Main menu items" settings page, which had no effect on the CrossBar home screen
+
 [B]CrossBar 0.3.6[/B]
 - Background colour setting: new "Changes each week" and "Changes each day" options
 
