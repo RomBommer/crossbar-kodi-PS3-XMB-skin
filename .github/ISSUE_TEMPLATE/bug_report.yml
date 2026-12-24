@@ -4,7 +4,7 @@ labels: [bug]
 body:
   - type: input
     id: device
-    attributes: {label: Device, description: "TV or box model, or PC operating system", placeholder: "Sony XR-75X90L (Google TV, Android 12)"}
+    attributes: {label: Device, description: "TV or box model, or PC operating system", placeholder: "Sony Bravia (Google TV, Android 12)"}
     validations: {required: true}
   - type: input
     id: kodi
