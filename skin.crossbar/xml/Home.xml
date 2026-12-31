@@ -268,7 +268,7 @@
 				<item>
 					<label>$LOCALIZE[1036]</label>
 					<icon>crossbar/icons/favourites.png</icon>
-					<onclick>ActivateWindow(Favourites)</onclick>
+					<onclick>ActivateWindow(favouritesbrowser)</onclick>
 					<visible>String.IsEqual(Container(7000).ListItem.Property(id),addons)</visible>
 				</item>
 				<item>

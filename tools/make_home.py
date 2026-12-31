@@ -80,7 +80,7 @@ ITEMS = {
         ("$LOCALIZE[1037]", "", "video", "ActivateWindow(Videos,addons://sources/video/,return)", None),
         ("$LOCALIZE[1038]", "", "music", "ActivateWindow(Music,addons://sources/audio/,return)", None),
         ("$LOCALIZE[1043]", "", "apps", "ActivateWindow(Programs,addons://sources/executable/,return)", None),
-        ("$LOCALIZE[1036]", "", "favourites", "ActivateWindow(Favourites)", None),
+        ("$LOCALIZE[1036]", "", "favourites", "ActivateWindow(favouritesbrowser)", None),
         ("Add-on browser", "Install, update and manage add-ons", "addons", "ActivateWindow(AddonBrowser)", None),
     ],
     "power": [
