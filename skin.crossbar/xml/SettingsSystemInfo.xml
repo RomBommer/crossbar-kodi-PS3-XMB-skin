@@ -98,7 +98,6 @@
 				<top>0</top>
 				<width>12</width>
 				<bottom>340</bottom>
-				<orientation>vertical</orientation>
 				<texturesliderbackground />
 				<animation effect="slide" end="6,0" time="300" tween="sine" easing="inout" condition="!Control.HasFocus(60)">conditional</animation>
 				<onleft>9000</onleft>
@@ -327,7 +326,7 @@
 						<width>auto</width>
 						<height>40</height>
 						<font>font12</font>
-						<label>Git:</label>
+						<label>$LOCALIZE[31745]</label>
 						<shadowcolor>black</shadowcolor>
 					</control>
 					<control type="label">

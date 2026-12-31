@@ -136,7 +136,7 @@
 		<param name="height">100</param>
 		<param name="wrapmultiline">false</param>
 		<param name="font">font25_title</param>
-		<param name="onclick"></param>
+		<param name="onclick">noop</param>
 		<param name="visible">true</param>
 		<param name="enable">true</param>
 		<definition>
@@ -169,6 +169,7 @@
 	</include>
 	<include name="PlaylistWindowButton">
 		<param name="width">100%</param>
+		<param name="onclick">noop</param>
 		<definition>
 			<control type="button" id="$PARAM[control_id]">
 				<width>$PARAM[width]</width>

@@ -66,7 +66,6 @@
 						<top>4</top>
 						<width>526</width>
 						<height>801</height>
-						<aspectratio>stretch</aspectratio>
 						<texture colordiffuse="AAFFFFFF" fallback="DefaultVideo.png">colors/black.png</texture>
 					</control>
 					<control type="image">
@@ -89,7 +88,6 @@
 				<control type="image">
 					<width>526</width>
 					<height>801</height>
-					<aspectratio>stretch</aspectratio>
 					<texture colordiffuse="FF555555">DefaultVideo.png</texture>
 				</control>
 				<control type="image">
@@ -129,7 +127,6 @@
 						<left>735</left>
 						<width>509</width>
 						<height>418</height>
-						<aligny>bottom</aligny>
 						<texture border="21">dialogs/dialog-bg.png</texture>
 						<visible>Integer.IsGreater(Container(4000).NumItems,0)</visible>
 					</control>
@@ -554,7 +551,6 @@
 					<onup>140</onup>
 					<ondown condition="!Integer.IsGreater(Container(5000).Position,4)">SetFocus(50,$INFO[Container(5000).Position])</ondown>
 					<ondown condition="Integer.IsGreater(Container(5000).Position,4)">SetFocus(50,4)</ondown>
-					<align>center</align>
 					<orientation>horizontal</orientation>
 					<scrolltime tween="quadratic">200</scrolltime>
 					<itemlayout height="142" width="245">

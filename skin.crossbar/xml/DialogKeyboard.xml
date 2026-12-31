@@ -56,7 +56,6 @@
 				<height>100</height>
 				<font>font37</font>
 				<align>center</align>
-				<aligny>center</aligny>
 				<texturefocus />
 				<texturenofocus />
 			</control>

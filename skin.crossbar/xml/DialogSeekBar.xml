@@ -28,7 +28,6 @@
 					<left>20</left>
 					<centertop>125</centertop>
 					<height>60</height>
-					<align>left</align>
 					<orientation>horizontal</orientation>
 					<itemgap>-5</itemgap>
 					<control type="image">
@@ -36,7 +35,6 @@
 						<left>20</left>
 						<width>60</width>
 						<height>60</height>
-						<aligny>center</aligny>
 						<texture>osd/fullscreen/buttons/record.png</texture>
 					</control>
 					<control type="label">
@@ -74,7 +72,6 @@
 				<align>center</align>
 				<aligny>top</aligny>
 				<label>$VAR[SeekLabel]</label>
-				<font>font13</font>
 				<shadowcolor>black</shadowcolor>
 			</control>
 			<control type="group">
@@ -313,20 +310,17 @@
 				<top>10</top>
 				<right>20</right>
 				<height>300</height>
-				<align>left</align>
 				<orientation>vertical</orientation>
 				<itemgap>10</itemgap>
 				<control type="textbox">
 					<height>294</height>
 					<label fallback="10005">$INFO[VideoPlayer.Tagline,[B],[/B][CR]]$INFO[VideoPlayer.Plot]</label>
-					<align>left</align>
 					<autoscroll delay="5000" repeat="7500" time="5000"></autoscroll>
 					<visible>Integer.IsGreaterOrEqual(Playlist.Position(video), Playlist.Length(video))</visible>
 				</control>
 				<control type="textbox">
 					<height>250</height>
 					<label fallback="10005">$INFO[VideoPlayer.Tagline,[B],[/B][CR]]$INFO[VideoPlayer.Plot]</label>
-					<align>left</align>
 					<autoscroll delay="5000" repeat="7500" time="5000"></autoscroll>
 					<visible>Integer.IsLess(Playlist.Position(video), Playlist.Length(video))</visible>
 				</control>

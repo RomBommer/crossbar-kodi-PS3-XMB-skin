@@ -210,7 +210,6 @@
 						<left>20</left>
 						<width>40</width>
 						<aspectratio align="left">keep</aspectratio>
-						<aligny>center</aligny>
 						<texture>icons/pvr/timers/recording.png</texture>
 						<visible>ListItem.Property(PVR.IsRecordingTimer)</visible>
 					</control>
@@ -218,7 +217,6 @@
 						<left>20</left>
 						<width>40</width>
 						<aspectratio align="left">keep</aspectratio>
-						<aligny>center</aligny>
 						<texture>icons/pvr/timers/bell.png</texture>
 						<visible>ListItem.Property(PVR.IsRemindingTimer)</visible>
 					</control>
@@ -264,7 +262,6 @@
 						<left>20</left>
 						<width>40</width>
 						<aspectratio align="left">keep</aspectratio>
-						<aligny>center</aligny>
 						<texture>icons/pvr/timers/recording.png</texture>
 						<visible>ListItem.Property(PVR.IsRecordingTimer)</visible>
 					</control>
@@ -272,7 +269,6 @@
 						<left>20</left>
 						<width>40</width>
 						<aspectratio align="left">keep</aspectratio>
-						<aligny>center</aligny>
 						<texture>icons/pvr/timers/bell.png</texture>
 						<visible>ListItem.Property(PVR.IsRemindingTimer)</visible>
 					</control>
@@ -309,7 +305,7 @@
 		<param name="visible">true</param>
 		<definition>
 			<control type="grouplist">
-				<visible>Window.IsActive(Home) | Window.IsActive(10025) | Window.IsActive(TVRecordings) | Window.IsActive(RadioRecordings)</visible>
+				<visible>Window.IsActive(Home) | Window.IsActive(videos) | Window.IsActive(TVRecordings) | Window.IsActive(RadioRecordings)</visible>
 				<orientation>horizontal</orientation>
 				<right>20</right>
 				<height>40</height>
@@ -538,27 +534,6 @@
 				</control>
 			</control>
 		</definition>
-	</include>
-	<include name="WeatherIconHome">
-		<control type="group">
-			<width>268</width>
-			<visible>!String.IsEmpty($PARAM[label])</visible>
-			<control type="image">
-				<left>40</left>
-				<width>80</width>
-				<height>80</height>
-				<texture colordiffuse="D0FFFFFF">$PARAM[texture]</texture>
-			</control>
-			<control type="textbox">
-				<top>110</top>
-				<width>160</width>
-				<height>63</height>
-				<font>font27_narrow</font>
-				<align>center</align>
-				<aligny>center</aligny>
-				<label>$INFO[$PARAM[label]]</label>
-			</control>
-		</control>
 	</include>
 	<include name="WeatherIconMyWeather">
 		<control type="group">
@@ -1652,7 +1627,6 @@
 				<width>240</width>
 				<height>160</height>
 				<texture>$INFO[ListItem.Icon]</texture>
-				<align>center</align>
 				<aspectratio>scale</aspectratio>
 			</control>
 			<control type="label">
@@ -1695,7 +1669,6 @@
 					<width>240</width>
 					<height>160</height>
 					<texture>$INFO[ListItem.Icon]</texture>
-					<align>center</align>
 					<aspectratio>scale</aspectratio>
 				</control>
 				<control type="label">

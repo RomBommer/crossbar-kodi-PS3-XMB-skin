@@ -142,7 +142,6 @@
 					</control>
 					<include content="PlaylistWindowButton">
 						<param name="control_id" value="21" />
-						<param name="onclick" value="" />
 						<param name="label" value="" />
 					</include>
 					<control type="radiobutton" id="22">
@@ -155,7 +154,6 @@
 					</control>
 					<include content="PlaylistWindowButton">
 						<param name="control_id" value="20" />
-						<param name="onclick" value="" />
 						<param name="label" value="$LOCALIZE[192]" />
 					</include>
 					<include content="PlaylistWindowButton">
@@ -183,7 +181,6 @@
 				<bottom>list_bottom</bottom>
 				<onleft>50</onleft>
 				<onright>9000</onright>
-				<orientation>vertical</orientation>
 				<animation effect="slide" end="6,0" time="300" tween="sine" easing="inout" condition="!Control.HasFocus(60)">conditional</animation>
 				<visible>Control.IsVisible(50)</visible>
 			</control>

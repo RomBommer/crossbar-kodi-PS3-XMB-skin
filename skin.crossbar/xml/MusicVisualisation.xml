@@ -90,7 +90,6 @@
 					<top>120</top>
 					<width>1450</width>
 					<height>40</height>
-					<align>left</align>
 					<orientation>horizontal</orientation>
 					<itemgap>20</itemgap>
 					<control type="label">
@@ -100,7 +99,6 @@
 						<font>font37</font>
 						<shadowcolor>black</shadowcolor>
 						<aligny>center</aligny>
-						<align>left</align>
 						<visible>!String.IsEmpty(MusicPlayer.Year)</visible>
 					</control>
 					<control type="label">
@@ -110,7 +108,6 @@
 						<font>font37</font>
 						<shadowcolor>black</shadowcolor>
 						<aligny>center</aligny>
-						<align>left</align>
 						<scroll>true</scroll>
 						<visible>!String.IsEmpty(MusicPlayer.Genre)</visible>
 					</control>
@@ -119,8 +116,6 @@
 						<height>40</height>
 						<texture fallback="flags/starrating/0.png">$INFO[MusicPlayer.UserRating,flags/starrating/,.png]</texture>
 						<aspectratio>keep</aspectratio>
-						<aligny>center</aligny>
-						<align>left</align>
 					</control>
 				</control>
 				<control type="label">

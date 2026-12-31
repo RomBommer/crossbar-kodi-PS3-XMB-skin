@@ -90,7 +90,6 @@
 				<top>100</top>
 				<width>12</width>
 				<height>750</height>
-				<orientation>vertical</orientation>
 				<onleft>5</onleft>
 				<onright>9000</onright>
 				<animation effect="fade" start="0" end="100" delay="300" time="320">WindowOpen</animation>

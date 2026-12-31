@@ -394,10 +394,7 @@
 							</include>
 							<label>$LOCALIZE[31033]</label>
 							<onup>130</onup>
-							<onleft>155</onleft>
 							<onright>120</onright>
-							<onup condition="Integer.IsGreater(Container(5000).CurrentItem,3)">210</onup>
-							<onup condition="!Integer.IsGreater(Container(5000).CurrentItem,3)">138</onup>
 						</control>
 						<control type="label">
 							<label>$INFO[ListItem.UserRating]</label>
@@ -413,7 +410,6 @@
 							<top>30</top>
 							<width>48</width>
 							<height>48</height>
-							<align>center</align>
 							<visible>String.IsEmpty(ListItem.UserRating)</visible>
 						</control>
 					</control>
@@ -514,7 +510,6 @@
 									<height>30</height>
 									<font>font27_narrow</font>
 									<label>$INFO[ListItem.Label,[COLOR accent],[/COLOR]] $INFO[ListItem.Label2]</label>
-									<scroll>false</scroll>
 									<visible>!Control.HasFocus(41)</visible>
 								</control>
 							</focusedlayout>

@@ -51,7 +51,6 @@
 							<height>74</height>
 							<texture border="0">colors/white.png</texture>
 							<colordiffuse>$INFO[ListItem.Label2]</colordiffuse>
-							<aspectratio>stretch</aspectratio>
 						</control>
 					</control>
 				</itemlayout>
@@ -72,7 +71,6 @@
 							<height>74</height>
 							<texture border="0">colors/white.png</texture>
 							<colordiffuse>$INFO[ListItem.Label2]</colordiffuse>
-							<aspectratio>stretch</aspectratio>
 						</control>
 					</control>
 				</focusedlayout>
@@ -84,14 +82,12 @@
 				<bottom>26</bottom>
 				<onleft condition="Control.IsVisible(6)">6</onleft>
 				<onright>9001</onright>
-				<orientation>vertical</orientation>
 			</control>
 			<control type="label">
 				<left>28</left>
 				<top>740</top>
 				<width>880</width>
 				<height>35</height>
-				<align>left</align>
 				<label>[COLOR accent]$LOCALIZE[737]: [/COLOR]$INFO[Container(6).ListItem.Label,, - ]$INFO[Container(6).ListItem.Label2,#,]</label>
 			</control>
 			<control type="label">

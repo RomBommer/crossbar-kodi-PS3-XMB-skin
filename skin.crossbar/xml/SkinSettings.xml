@@ -181,9 +181,9 @@
 				<bottom>140</bottom>
 				<onleft>9000</onleft>
 				<onright>60</onright>
-				<onup>610</onup>
+				<onup>622</onup>
 				<pagecontrol>60</pagecontrol>
-				<ondown>610</ondown>
+				<ondown>622</ondown>
 				<visible>Container(9000).HasFocus(4)</visible>
 				<control type="radiobutton" id="623">
 					<label>$LOCALIZE[31172]</label>
@@ -285,17 +285,16 @@
 				<top>0</top>
 				<bottom>0</bottom>
 				<width>12</width>
-				<orientation>vertical</orientation>
 				<texturesliderbackground />
 				<animation effect="slide" end="6,0" time="300" tween="sine" easing="inout" condition="!Control.HasFocus(60)">conditional</animation>
-				<onleft>610</onleft>
-				<onright>610</onright>
+				<onleft>622</onleft>
+				<onright>622</onright>
 				<animation effect="fade" start="0" end="100" time="200" delay="300">Visible</animation>
 				<animation effect="fade" start="100" end="0" time="200">Hidden</animation>
 				<animation effect="fade" start="0" end="100" delay="300" time="320">WindowOpen</animation>
 				<animation effect="fade" start="100" end="0" time="150">WindowClose</animation>
 				<hitrect x="0" y="0" w="60" h="100%" />
-				<visible>Control.IsVisible(610)</visible>
+				<visible>Control.IsVisible(622)</visible>
 			</control>
 		</control>
 		<include content="TopBar">

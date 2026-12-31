@@ -1003,6 +1003,7 @@ msgstr ""
 #. Label to show the subtitle language
 msgctxt "#31615"
 msgid "Subtitle language"
+msgstr ""
 
 #: /xml/Home.xml
 msgctxt "#31700"
@@ -1188,6 +1189,11 @@ msgid "Changes each day"
 msgstr ""
 
 #: /xml/SkinSettings.xml
+#: /xml/SettingsSystemInfo.xml
+msgctxt "#31745"
+msgid "Git:"
+msgstr ""
+
 msgctxt "#31750"
 msgid "CrossBar: animated wave background"
 msgstr ""

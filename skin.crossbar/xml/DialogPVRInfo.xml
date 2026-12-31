@@ -19,14 +19,12 @@
 						<left>-16</left>
 						<width>566</width>
 						<height>718</height>
-						<aspectratio>stretch</aspectratio>
 						<texture border="21">dialogs/dialog-bg.png</texture>
 					</control>
 					<control type="image">
 						<left>14</left>
 						<width>505</width>
 						<height>655</height>
-						<aligny>center</aligny>
 						<aspectratio>keep</aspectratio>
 						<texture fallback="DefaultTVShows.png">$INFO[ListItem.ChannelLogo]</texture>
 						<visible>!String.IsEmpty(ListItem.ChannelLogo) + String.IsEmpty(ListItem.Art(thumb)) + String.IsEmpty(ListItem.EpgEventIcon)</visible>
@@ -35,7 +33,6 @@
 						<left>14</left>
 						<width>505</width>
 						<height>655</height>
-						<aligny>center</aligny>
 						<aspectratio>keep</aspectratio>
 						<texture fallback="DefaultMovies.png">$INFO[ListItem.EpgEventIcon]</texture>
 						<visible>String.IsEmpty(ListItem.ChannelLogo) + String.IsEmpty(ListItem.Art(thumb)) + !String.IsEmpty(ListItem.EpgEventIcon)</visible>
@@ -45,7 +42,6 @@
 						<width>505</width>
 						<height>655</height>
 						<aspectratio>keep</aspectratio>
-						<aligny>center</aligny>
 						<texture fallback="DefaultMovies.png">$INFO[ListItem.Art(thumb)]</texture>
 						<visible>String.IsEmpty(ListItem.ChannelLogo) + !String.IsEmpty(ListItem.Art(thumb)) + String.IsEmpty(ListItem.EpgEventIcon)</visible>
 					</control>
@@ -105,7 +101,6 @@
 						<left>755</left>
 						<width>509</width>
 						<height>718</height>
-						<aligny>bottom</aligny>
 						<texture border="21">dialogs/dialog-bg.png</texture>
 						<visible>Integer.IsGreater(Container(4000).NumItems,0)</visible>
 					</control>
@@ -119,7 +114,6 @@
 						<onclick condition="!String.IsEmpty(ListItem.Plot)">SetProperty(TextViewer_Header,$LOCALIZE[207],home)</onclick>
 						<onclick condition="!String.IsEmpty(ListItem.Plot)">SetProperty(TextViewer_Text,$ESCINFO[ListItem.Plot],home)</onclick>
 						<onclick condition="!String.IsEmpty(ListItem.Plot)">ActivateWindow(1102)</onclick>
-						<onup>50</onup>
 						<onleft>4000</onleft>
 						<onright>4000</onright>
 						<ondown>5000</ondown>

@@ -179,7 +179,6 @@
 									<height>30</height>
 									<font>font27_narrow</font>
 									<label>$INFO[ListItem.Label,[COLOR accent],[/COLOR]]</label>
-									<scroll>false</scroll>
 								</control>
 								<control type="label">
 									<left>10</left>
@@ -188,7 +187,6 @@
 									<height>30</height>
 									<font>font27_narrow</font>
 									<label>$INFO[ListItem.Label2]</label>
-									<scroll>false</scroll>
 								</control>
 								<control type="image">
 									<right>25</right>

@@ -80,7 +80,6 @@
 			<height>243</height>
 			<onleft>10</onleft>
 			<onright>9000</onright>
-			<orientation>vertical</orientation>
 		</control>
 		<control type="grouplist" id="9000">
 			<left>880</left>
@@ -121,7 +120,6 @@
 			<width>1140</width>
 			<height>90</height>
 			<align>center</align>
-			<aligny>center</aligny>
 			<label></label>
 			<onup>10</onup>
 			<ondown>9001</ondown>

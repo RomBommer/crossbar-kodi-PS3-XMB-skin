@@ -213,8 +213,6 @@
 				<top>522</top>
 				<width>24</width>
 				<height>24</height>
-				<align>left</align>
-				<aligny>center</aligny>
 				<texture>$VAR[ItemTypeIconVar]</texture>
 			</control>
 			<control type="image">
@@ -222,8 +220,6 @@
 				<top>522</top>
 				<width>24</width>
 				<height>24</height>
-				<align>left</align>
-				<aligny>center</aligny>
 				<texture>overlays/extras.png</texture>
 				<visible>ListItem.HasVideoVersions + ListItem.HasVideoExtras + !$EXP[videoasset_true] + !System.GetBool(videolibrary.flattenversions)</visible>
 			</control>
@@ -245,8 +241,6 @@
 				<width>24</width>
 				<height>24</height>
 				<texture>$VAR[ItemStatusIconVar]</texture>
-				<align>right</align>
-				<aligny>center</aligny>
 			</control>
 		</control>
 	</include>

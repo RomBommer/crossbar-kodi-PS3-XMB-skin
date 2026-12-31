@@ -233,7 +233,6 @@
 					<width>120</width>
 					<height>120</height>
 					<align>right</align>
-					<aligny>center</aligny>
 					<onclick>ActivateWindow(addonbrowser,root)</onclick>
 					<font>font12</font>
 					<label/>
@@ -255,7 +254,6 @@
 					<width>157</width>
 					<height>110</height>
 					<align>right</align>
-					<aligny>center</aligny>
 					<onclick>ActivateWindow(addonbrowser,addons://outdated/,return)</onclick>
 					<font>font12</font>
 					<label/>
@@ -279,7 +277,6 @@
 					<width>120</width>
 					<height>120</height>
 					<align>right</align>
-					<aligny>center</aligny>
 					<onclick>ActivateWindow(systemsettings,addons)</onclick>
 					<font>font12</font>
 					<label/>

@@ -75,7 +75,6 @@
 		<subtype>text</subtype>
 		<textoffsetx>-5</textoffsetx>
 		<textoffsety>0</textoffsety>
-		<pulseonselect>no</pulseonselect>
 	</default>
 	<default type="spincontrolex">
 		<spinwidth>32</spinwidth>

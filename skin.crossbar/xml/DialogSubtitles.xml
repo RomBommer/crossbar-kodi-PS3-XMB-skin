@@ -215,7 +215,6 @@
 					<onright>160</onright>
 					<ondown>73</ondown>
 					<onup>73</onup>
-					<orientation>vertical</orientation>
 				</control>
 			</control>
 			<control type="group">

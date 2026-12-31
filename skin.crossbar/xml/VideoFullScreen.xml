@@ -8,7 +8,6 @@
 				<top>15</top>
 				<width>1770</width>
 				<height>100</height>
-				<label></label>
 				<font>font12</font>
 				<shadowcolor>black</shadowcolor>
 			</control>
@@ -17,7 +16,6 @@
 				<top>45</top>
 				<width>1770</width>
 				<height>100</height>
-				<label></label>
 				<font>font12</font>
 				<shadowcolor>black</shadowcolor>
 			</control>
@@ -26,7 +24,6 @@
 				<top>75</top>
 				<width>1770</width>
 				<height>100</height>
-				<label></label>
 				<font>font12</font>
 				<shadowcolor>black</shadowcolor>
 			</control>
@@ -70,7 +67,6 @@
 				<height>200</height>
 				<aligny>center</aligny>
 				<align>center</align>
-				<font>font13</font>
 			</control>
 		</control>
 	</controls>

@@ -24,7 +24,6 @@
 				<top>25</top>
 				<width>110</width>
 				<height>110</height>
-				<aspectratio>stretch</aspectratio>
 			</control>
 			<control type="fadelabel" id="401">
 				<description>Line 1 Label</description>

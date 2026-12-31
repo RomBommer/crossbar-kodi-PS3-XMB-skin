@@ -62,7 +62,6 @@
 						<width>80</width>
 						<height>80</height>
 						<aspectratio>keep</aspectratio>
-						<aligny>center</aligny>
 						<texture>icons/pvr/timers/recording.png</texture>
 						<visible>ListItem.Property(PVR.IsRecordingTimer)</visible>
 					</control>
@@ -72,7 +71,6 @@
 						<width>80</width>
 						<height>80</height>
 						<aspectratio>keep</aspectratio>
-						<aligny>center</aligny>
 						<texture>icons/pvr/timers/bell.png</texture>
 						<visible>ListItem.Property(PVR.IsRemindingTimer)</visible>
 					</control>
@@ -130,7 +128,6 @@
 						<width>80</width>
 						<height>80</height>
 						<aspectratio>keep</aspectratio>
-						<aligny>center</aligny>
 						<texture>icons/pvr/timers/recording.png</texture>
 						<visible>ListItem.Property(PVR.IsRecordingTimer)</visible>
 					</control>
@@ -140,7 +137,6 @@
 						<width>80</width>
 						<height>80</height>
 						<aspectratio>keep</aspectratio>
-						<aligny>center</aligny>
 						<texture>icons/pvr/timers/bell.png</texture>
 						<visible>ListItem.Property(PVR.IsRemindingTimer)</visible>
 					</control>
@@ -278,7 +274,6 @@
 						<width>30</width>
 						<height>30</height>
 						<aspectratio>keep</aspectratio>
-						<aligny>center</aligny>
 						<texture>icons/menumarks/tick.png</texture>
 						<visible>ListItem.IsSelected</visible>
 					</control>
@@ -306,7 +301,6 @@
 						<width>30</width>
 						<height>30</height>
 						<aspectratio>keep</aspectratio>
-						<align>right</align>
 						<texture>icons/menumarks/star.png</texture>
 						<visible>ListItem.Property(stream.isdefault)</visible>
 					</control>
@@ -326,7 +320,6 @@
 						<width>30</width>
 						<height>30</height>
 						<aspectratio>keep</aspectratio>
-						<aligny>center</aligny>
 						<texture>icons/menumarks/tick.png</texture>
 						<visible>ListItem.IsSelected</visible>
 					</control>
@@ -355,8 +348,6 @@
 						<width>30</width>
 						<height>30</height>
 						<aspectratio>keep</aspectratio>
-						<align>right</align>
-						<aligny>center</aligny>
 						<texture>icons/menumarks/star.png</texture>
 						<visible>ListItem.Property(stream.isdefault)</visible>
 					</control>
@@ -465,7 +456,6 @@
 						<width>30</width>
 						<height>30</height>
 						<aspectratio>keep</aspectratio>
-						<aligny>center</aligny>
 						<texture>icons/menumarks/tick.png</texture>
 						<visible>ListItem.IsSelected</visible>
 					</control>
@@ -493,7 +483,6 @@
 						<width>30</width>
 						<height>30</height>
 						<aspectratio>keep</aspectratio>
-						<align>right</align>
 						<texture>icons/menumarks/star.png</texture>
 						<visible>ListItem.Property(stream.isdefault)</visible>
 					</control>
@@ -513,7 +502,6 @@
 						<width>30</width>
 						<height>30</height>
 						<aspectratio>keep</aspectratio>
-						<aligny>center</aligny>
 						<texture>icons/menumarks/tick.png</texture>
 						<visible>ListItem.IsSelected</visible>
 					</control>
@@ -542,7 +530,6 @@
 						<width>30</width>
 						<height>30</height>
 						<aspectratio>keep</aspectratio>
-						<align>right</align>
 						<texture>icons/menumarks/star.png</texture>
 						<visible>ListItem.Property(stream.isdefault)</visible>
 					</control>
@@ -651,7 +638,6 @@
 						<width>30</width>
 						<height>30</height>
 						<aspectratio>keep</aspectratio>
-						<aligny>center</aligny>
 						<texture>icons/menumarks/tick.png</texture>
 						<visible>ListItem.IsSelected</visible>
 					</control>
@@ -679,7 +665,6 @@
 						<width>30</width>
 						<height>30</height>
 						<aspectratio>keep</aspectratio>
-						<align>right</align>
 						<texture>icons/menumarks/star.png</texture>
 						<visible>ListItem.Property(stream.isdefault)</visible>
 					</control>
@@ -699,7 +684,6 @@
 						<width>30</width>
 						<height>30</height>
 						<aspectratio>keep</aspectratio>
-						<aligny>center</aligny>
 						<texture>icons/menumarks/tick.png</texture>
 						<visible>ListItem.IsSelected</visible>
 					</control>
@@ -728,7 +712,6 @@
 						<width>30</width>
 						<height>30</height>
 						<aspectratio>keep</aspectratio>
-						<align>right</align>
 						<texture>icons/menumarks/star.png</texture>
 						<visible>ListItem.Property(stream.isdefault)</visible>
 					</control>
