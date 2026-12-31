@@ -101,6 +101,6 @@ Bug reports with a device model and Kodi version are the most useful thing you c
 
 ## Credits and license
 
-Built on [Estuary](https://github.com/xbmc/xbmc/tree/master/addons/skin.estuary) by phil65 and Ichabod Fletchman (Team Kodi). Skin XML is GPL-2.0-or-later. Artwork inherited from Estuary is CC BY-SA 4.0, except two sample photos in `extras/home-images/` that Estuary ships as CC0 (see that folder's LICENSE). CrossBar's own artwork and sounds are GPL-2.0-or-later. See `skin.crossbar/LICENSE.txt`.
+Built on [Estuary](https://github.com/xbmc/xbmc/tree/master/addons/skin.estuary) by phil65 and Ichabod Fletchman (Team Kodi). Skin XML is GPL-2.0-or-later. Artwork inherited from Estuary is CC BY-SA 4.0, except two sample photos in `extras/home-images/` that Estuary ships as CC0 (see that folder's LICENSE). CrossBar's own artwork and sounds are GPL-2.0-or-later. The full GPL text is in [`LICENSE`](LICENSE); the per-add-on details are in `skin.crossbar/LICENSE.txt` and `resource.uisounds.crossbar/LICENSE.txt`.
 
 CrossBar is an independent hobby project. It is not affiliated with or endorsed by Sony or Team Kodi. "PS3", "PlayStation" and "XMB" are trademarks of Sony Interactive Entertainment and are used here only to describe the style of menu.
